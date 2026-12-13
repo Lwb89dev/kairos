@@ -4,6 +4,13 @@ All notable changes to **Echoes Tasks** (formerly *Kairos*) are documented in th
 on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and this project
 adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.2.1] - 2026-12-13
+
+### Changed
+
+- **Redesigned Echoes Tasks icon**: Replaced the subtle small-checkbox icon with a bold, high-contrast checkmark centerpiece and top clipboard clip in the Echoes visual style, making **Tasks** immediately distinguishable from **Notes** and **Calendar** at Android launcher size.
+- Regenerated Android adaptive launcher icons and Android 12+ splash screen assets.
+
 ## [1.2.0] - 2026-12-13
 
 ### Changed
@@ -203,7 +210,8 @@ First public release.
 - See [docs/SECURITY_AUDIT.md](docs/SECURITY_AUDIT.md) for the full audit
   record of this release.
 
-[Unreleased]: https://github.com/Lwb89dev/kairos/compare/v1.2.0...HEAD
+[Unreleased]: https://github.com/Lwb89dev/kairos/compare/v1.2.1...HEAD
+[1.2.1]: https://github.com/Lwb89dev/kairos/compare/v1.2.0...v1.2.1
 [1.2.0]: https://github.com/Lwb89dev/kairos/compare/v1.1.0...v1.2.0
 [1.1.0]: https://github.com/Lwb89dev/kairos/compare/v1.0.0...v1.1.0
 [1.0.0]: https://github.com/Lwb89dev/kairos/releases/tag/v1.0.0
