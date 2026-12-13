@@ -59,7 +59,7 @@ class AppLocalizationsBg extends AppLocalizations {
   String get sectionSupport => 'Подкрепа';
 
   @override
-  String get supportKairosTitle => 'Подкрепете Kairos';
+  String get supportKairosTitle => 'Подкрепете Echoes Tasks';
 
   @override
   String lightningAddressCopied(String address) {
@@ -204,7 +204,7 @@ class AppLocalizationsBg extends AppLocalizations {
 
   @override
   String get relaySetupBody =>
-      'Релеите съхраняват криптирани задачи за синхронизация с Kairos на другите ви устройства. Добавете един или повече, или оставете това поле празно и конфигурирайте синхронизацията по-късно.';
+      'Релеите съхраняват криптирани задачи за синхронизация с Echoes Tasks на другите ви устройства. Добавете един или повече, или оставете това поле празно и конфигурирайте синхронизацията по-късно.';
 
   @override
   String get relaySettingsLoadError =>
@@ -383,7 +383,7 @@ class AppLocalizationsBg extends AppLocalizations {
 
   @override
   String get storageFailureMessage =>
-      'Kairos не можа да отвори криптираната си локална база данни. Рестартирайте приложението. Не изтривайте данните на приложението; ако проблемът продължава, докладвайте го поверително.';
+      'Echoes Tasks не можа да отвори криптираната си локална база данни. Рестартирайте приложението. Не изтривайте данните на приложението; ако проблемът продължава, докладвайте го поверително.';
 
   @override
   String get remindersLabel => 'Напомняния';
@@ -450,11 +450,11 @@ class AppLocalizationsBg extends AppLocalizations {
   String get sectionReminders => 'Напомняния';
 
   @override
-  String get addToCalendarTitle => 'Добавяне в календара на Astraea';
+  String get addToCalendarTitle => 'Добавяне в календара на Echoes Calendar';
 
   @override
   String get addToCalendarSubtitle =>
-      'Тази задача се показва и в календара и приспособлението на Astraea, в деня на срока.';
+      'Тази задача се показва и в календара и приспособлението на Echoes Calendar, в деня на срока.';
 
   @override
   String get addToCalendarNeedsSync => 'Изисква акаунт, реле и краен срок';

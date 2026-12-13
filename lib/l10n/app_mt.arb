@@ -16,7 +16,7 @@
   "sectionLanguage": "Lingwa",
   "langSystem": "Sistema",
   "sectionSupport": "Appoġġ",
-  "supportKairosTitle": "Appoġġja lil Kairos",
+  "supportKairosTitle": "Appoġġja lil Echoes Tasks",
   "lightningAddressCopied": "Ma nstab l-ebda kartafoll Lightning — l-indirizz ġie kkupjat: {address}",
   "@lightningAddressCopied": {
     "placeholders": {
@@ -78,7 +78,7 @@
   "loginPageTitle": "Idħol biex tissinkronizza l-kompiti kriptati tiegħek",
   "loginPageBody": "Uża identità Nostr għal sinkronizzazzjoni mhux obbligatorja bejn diversi apparati, jew kompli mingħajr kont u żomm kollox lokali.",
   "relaySetupTitle": "Agħżel ir-relays tiegħek",
-  "relaySetupBody": "Ir-relays jaħżnu kompiti kriptati għas-sinkronizzazzjoni ma' Kairos fuq l-apparati l-oħra tiegħek. Żid wieħed jew aktar, jew ħalliha vojta u kkonfigura s-sinkronizzazzjoni aktar tard.",
+  "relaySetupBody": "Ir-relays jaħżnu kompiti kriptati għas-sinkronizzazzjoni ma' Echoes Tasks fuq l-apparati l-oħra tiegħek. Żid wieħed jew aktar, jew ħalliha vojta u kkonfigura s-sinkronizzazzjoni aktar tard.",
   "relaySettingsLoadError": "Ma setgħux jitgħabbew is-settings tar-relay.",
   "taskGoneMessage": "Dan il-kompitu m'għadux jeżisti.",
   "taskDetailsTitle": "Kompitu",
@@ -157,7 +157,7 @@
   "importKeyButton": "Importa ċavetta eżistenti",
   "importKeyFieldLabel": "nsec jew ċavetta privata eżadeċimali",
   "importButton": "Importa",
-  "storageFailureMessage": "Kairos ma setax jiftaħ id-database lokali kriptata tiegħu. Erġa' ibda l-app. Tħassarx id-dejta tal-app; jekk il-problema tippersisti, irrapportaha b'mod privat.",
+  "storageFailureMessage": "Echoes Tasks ma setax jiftaħ id-database lokali kriptata tiegħu. Erġa' ibda l-app. Tħassarx id-dejta tal-app; jekk il-problema tippersisti, irrapportaha b'mod privat.",
   "remindersLabel": "Tfakkiriet",
   "addReminderButton": "Żid tfakkira",
   "remindersNeedDueDate": "Issettja data ta’ skadenza biex iżżid tfakkiriet",
@@ -170,7 +170,7 @@
   "notificationsTitle": "Tfakkiriet tal-kompiti",
   "notificationsSubtitle": "Avżani qabel l-iskadenza ta’ kompitu",
   "sectionReminders": "Tfakkiriet",
-  "addToCalendarTitle": "Żid mal-kalendarju Astraea",
-  "addToCalendarSubtitle": "Dan il-kompitu jidher ukoll fil-kalendarju u fil-widget ta’ Astraea, fil-jum tal-iskadenza.",
+  "addToCalendarTitle": "Żid mal-kalendarju Echoes Calendar",
+  "addToCalendarSubtitle": "Dan il-kompitu jidher ukoll fil-kalendarju u fil-widget ta’ Echoes Calendar, fil-jum tal-iskadenza.",
   "addToCalendarNeedsSync": "Jeħtieġ kont, relay u data ta’ skadenza"
 }

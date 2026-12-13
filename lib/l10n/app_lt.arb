@@ -16,7 +16,7 @@
   "sectionLanguage": "Kalba",
   "langSystem": "Sistemos",
   "sectionSupport": "Parama",
-  "supportKairosTitle": "Paremti Kairos",
+  "supportKairosTitle": "Paremti Echoes Tasks",
   "lightningAddressCopied": "Lightning piniginė nerasta — adresas nukopijuotas: {address}",
   "@lightningAddressCopied": {
     "placeholders": {
@@ -78,7 +78,7 @@
   "loginPageTitle": "Prisijunkite, kad sinchronizuotumėte savo šifruotas užduotis",
   "loginPageBody": "Naudokite Nostr tapatybę neprivalomam sinchronizavimui tarp kelių įrenginių arba tęskite be paskyros ir viską laikykite vietoje.",
   "relaySetupTitle": "Pasirinkite savo relias",
-  "relaySetupBody": "Relės saugo šifruotas užduotis sinchronizavimui su Kairos jūsų kituose įrenginiuose. Pridėkite vieną ar daugiau arba palikite tuščią ir sukonfigūruokite sinchronizavimą vėliau.",
+  "relaySetupBody": "Relės saugo šifruotas užduotis sinchronizavimui su Echoes Tasks jūsų kituose įrenginiuose. Pridėkite vieną ar daugiau arba palikite tuščią ir sukonfigūruokite sinchronizavimą vėliau.",
   "relaySettingsLoadError": "Nepavyko įkelti relių nustatymų.",
   "taskGoneMessage": "Ši užduotis nebeegzistuoja.",
   "taskDetailsTitle": "Užduotis",
@@ -157,7 +157,7 @@
   "importKeyButton": "Importuoti esamą raktą",
   "importKeyFieldLabel": "nsec arba šešioliktainis privatus raktas",
   "importButton": "Importuoti",
-  "storageFailureMessage": "Kairos nepavyko atverti šifruotos vietinės duomenų bazės. Paleiskite programą iš naujo. Nevalykite programos duomenų; jei problema kartojasi, praneškite apie ją privačiai.",
+  "storageFailureMessage": "Echoes Tasks nepavyko atverti šifruotos vietinės duomenų bazės. Paleiskite programą iš naujo. Nevalykite programos duomenų; jei problema kartojasi, praneškite apie ją privačiai.",
   "remindersLabel": "Priminimai",
   "addReminderButton": "Pridėti priminimą",
   "remindersNeedDueDate": "Nustatyk terminą, kad galėtum pridėti priminimų",
@@ -170,7 +170,7 @@
   "notificationsTitle": "Užduočių priminimai",
   "notificationsSubtitle": "Pranešti man prieš užduoties terminą",
   "sectionReminders": "Priminimai",
-  "addToCalendarTitle": "Pridėti į Astraea kalendorių",
-  "addToCalendarSubtitle": "Ši užduotis termino dieną taip pat matoma Astraea kalendoriuje ir valdiklyje.",
+  "addToCalendarTitle": "Pridėti į Echoes Calendar kalendorių",
+  "addToCalendarSubtitle": "Ši užduotis termino dieną taip pat matoma Echoes Calendar kalendoriuje ir valdiklyje.",
   "addToCalendarNeedsSync": "Reikia paskyros, relės ir termino"
 }

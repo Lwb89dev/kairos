@@ -58,7 +58,7 @@ class AppLocalizationsNl extends AppLocalizations {
   String get sectionSupport => 'Ondersteuning';
 
   @override
-  String get supportKairosTitle => 'Steun Kairos';
+  String get supportKairosTitle => 'Steun Echoes Tasks';
 
   @override
   String lightningAddressCopied(String address) {
@@ -202,7 +202,7 @@ class AppLocalizationsNl extends AppLocalizations {
 
   @override
   String get relaySetupBody =>
-      'Relays slaan versleutelde taken op voor synchronisatie met Kairos op je andere apparaten. Voeg er een of meer toe, of laat dit leeg en stel synchronisatie later in.';
+      'Relays slaan versleutelde taken op voor synchronisatie met Echoes Tasks op je andere apparaten. Voeg er een of meer toe, of laat dit leeg en stel synchronisatie later in.';
 
   @override
   String get relaySettingsLoadError =>
@@ -379,7 +379,7 @@ class AppLocalizationsNl extends AppLocalizations {
 
   @override
   String get storageFailureMessage =>
-      'Kairos kon de versleutelde lokale database niet openen. Start de app opnieuw. Wis geen app-gegevens; als het probleem aanhoudt, meld dit dan privé.';
+      'Echoes Tasks kon de versleutelde lokale database niet openen. Start de app opnieuw. Wis geen app-gegevens; als het probleem aanhoudt, meld dit dan privé.';
 
   @override
   String get remindersLabel => 'Herinneringen';
@@ -445,11 +445,11 @@ class AppLocalizationsNl extends AppLocalizations {
   String get sectionReminders => 'Herinneringen';
 
   @override
-  String get addToCalendarTitle => 'Aan Astraea-agenda toevoegen';
+  String get addToCalendarTitle => 'Aan Echoes Calendar toevoegen';
 
   @override
   String get addToCalendarSubtitle =>
-      'Deze taak verschijnt op de vervaldag ook in de agenda en widget van Astraea.';
+      'Deze taak verschijnt op de vervaldag ook in Echoes Calendar en de widget.';
 
   @override
   String get addToCalendarNeedsSync =>

@@ -58,7 +58,7 @@ class AppLocalizationsJa extends AppLocalizations {
   String get sectionSupport => 'サポート';
 
   @override
-  String get supportKairosTitle => 'Kairosを応援する';
+  String get supportKairosTitle => 'Echoes Tasksを応援する';
 
   @override
   String lightningAddressCopied(String address) {
@@ -197,7 +197,7 @@ class AppLocalizationsJa extends AppLocalizations {
 
   @override
   String get relaySetupBody =>
-      'リレーは他のKairos端末との同期のために暗号化タスクを保存します。1つ以上追加するか、空のままにして後で同期を設定できます。';
+      'リレーは他のEchoes Tasks端末との同期のために暗号化タスクを保存します。1つ以上追加するか、空のままにして後で同期を設定できます。';
 
   @override
   String get relaySettingsLoadError => 'リレー設定を読み込めませんでした。';
@@ -370,7 +370,7 @@ class AppLocalizationsJa extends AppLocalizations {
 
   @override
   String get storageFailureMessage =>
-      'Kairosは暗号化されたローカルデータベースを開けませんでした。アプリを再起動してください。アプリのデータは消去せず、問題が続く場合は非公開で報告してください。';
+      'Echoes Tasksは暗号化されたローカルデータベースを開けませんでした。アプリを再起動してください。アプリのデータは消去せず、問題が続く場合は非公開で報告してください。';
 
   @override
   String get remindersLabel => 'リマインダー';
@@ -432,11 +432,11 @@ class AppLocalizationsJa extends AppLocalizations {
   String get sectionReminders => 'リマインダー';
 
   @override
-  String get addToCalendarTitle => 'Astraea のカレンダーに追加';
+  String get addToCalendarTitle => 'Echoes Calendar のカレンダーに追加';
 
   @override
   String get addToCalendarSubtitle =>
-      'このタスクは期限の日に Astraea のカレンダーとウィジェットにも表示されます。';
+      'このタスクは期限の日に Echoes Calendar のカレンダーとウィジェットにも表示されます。';
 
   @override
   String get addToCalendarNeedsSync => 'アカウント、リレー、期限が必要です';

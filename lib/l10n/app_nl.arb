@@ -16,7 +16,7 @@
   "sectionLanguage": "Taal",
   "langSystem": "Systeem",
   "sectionSupport": "Ondersteuning",
-  "supportKairosTitle": "Steun Kairos",
+  "supportKairosTitle": "Steun Echoes Tasks",
   "lightningAddressCopied": "Geen Lightning-wallet gevonden — adres gekopieerd: {address}",
   "@lightningAddressCopied": {
     "placeholders": {
@@ -78,7 +78,7 @@
   "loginPageTitle": "Log in om je versleutelde taken te synchroniseren",
   "loginPageBody": "Gebruik een Nostr-identiteit voor optionele synchronisatie tussen meerdere apparaten, of ga verder zonder account en houd alles lokaal.",
   "relaySetupTitle": "Kies je relays",
-  "relaySetupBody": "Relays slaan versleutelde taken op voor synchronisatie met Kairos op je andere apparaten. Voeg er een of meer toe, of laat dit leeg en stel synchronisatie later in.",
+  "relaySetupBody": "Relays slaan versleutelde taken op voor synchronisatie met Echoes Tasks op je andere apparaten. Voeg er een of meer toe, of laat dit leeg en stel synchronisatie later in.",
   "relaySettingsLoadError": "Relay-instellingen konden niet worden geladen.",
   "taskGoneMessage": "Deze taak bestaat niet meer.",
   "taskDetailsTitle": "Taak",
@@ -157,7 +157,7 @@
   "importKeyButton": "Bestaande sleutel importeren",
   "importKeyFieldLabel": "nsec of hexadecimale privésleutel",
   "importButton": "Importeren",
-  "storageFailureMessage": "Kairos kon de versleutelde lokale database niet openen. Start de app opnieuw. Wis geen app-gegevens; als het probleem aanhoudt, meld dit dan privé.",
+  "storageFailureMessage": "Echoes Tasks kon de versleutelde lokale database niet openen. Start de app opnieuw. Wis geen app-gegevens; als het probleem aanhoudt, meld dit dan privé.",
   "remindersLabel": "Herinneringen",
   "addReminderButton": "Herinnering toevoegen",
   "remindersNeedDueDate": "Stel een vervaldatum in om herinneringen toe te voegen",
@@ -170,7 +170,7 @@
   "notificationsTitle": "Taakherinneringen",
   "notificationsSubtitle": "Waarschuw mij voordat een taak verloopt",
   "sectionReminders": "Herinneringen",
-  "addToCalendarTitle": "Aan Astraea-agenda toevoegen",
-  "addToCalendarSubtitle": "Deze taak verschijnt op de vervaldag ook in de agenda en widget van Astraea.",
+  "addToCalendarTitle": "Aan Echoes Calendar toevoegen",
+  "addToCalendarSubtitle": "Deze taak verschijnt op de vervaldag ook in Echoes Calendar en de widget.",
   "addToCalendarNeedsSync": "Vereist een account, een relay en een vervaldatum"
 }

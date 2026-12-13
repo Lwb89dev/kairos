@@ -23,7 +23,7 @@ void main() {
       ),
     );
     await tester.pumpAndSettle();
-    expect(find.text('Welcome to Kairos'), findsOneWidget);
+    expect(find.text('Welcome to Echoes Tasks'), findsOneWidget);
 
     final pages = find.byType(PageView);
     await tester.drag(pages, const Offset(-700, 0));

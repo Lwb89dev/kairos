@@ -59,7 +59,7 @@ class AppLocalizationsRu extends AppLocalizations {
   String get sectionSupport => 'Поддержка';
 
   @override
-  String get supportKairosTitle => 'Поддержать Kairos';
+  String get supportKairosTitle => 'Поддержать Echoes Tasks';
 
   @override
   String lightningAddressCopied(String address) {
@@ -204,7 +204,7 @@ class AppLocalizationsRu extends AppLocalizations {
 
   @override
   String get relaySetupBody =>
-      'Реле хранят зашифрованные задачи для синхронизации с Kairos на других ваших устройствах. Добавьте один или несколько или оставьте это поле пустым и настройте синхронизацию позже.';
+      'Реле хранят зашифрованные задачи для синхронизации с Echoes Tasks на других ваших устройствах. Добавьте один или несколько или оставьте это поле пустым и настройте синхронизацию позже.';
 
   @override
   String get relaySettingsLoadError => 'Не удалось загрузить настройки реле.';
@@ -381,7 +381,7 @@ class AppLocalizationsRu extends AppLocalizations {
 
   @override
   String get storageFailureMessage =>
-      'Kairos не удалось открыть зашифрованную локальную базу данных. Перезапустите приложение. Не удаляйте данные приложения; если проблема не исчезнет, сообщите о ней конфиденциально.';
+      'Echoes Tasks не удалось открыть зашифрованную локальную базу данных. Перезапустите приложение. Не удаляйте данные приложения; если проблема не исчезнет, сообщите о ней конфиденциально.';
 
   @override
   String get remindersLabel => 'Напоминания';
@@ -452,11 +452,11 @@ class AppLocalizationsRu extends AppLocalizations {
   String get sectionReminders => 'Напоминания';
 
   @override
-  String get addToCalendarTitle => 'Добавить в календарь Astraea';
+  String get addToCalendarTitle => 'Добавить в календарь Echoes Calendar';
 
   @override
   String get addToCalendarSubtitle =>
-      'Эта задача появится также в календаре и виджете Astraea в день срока.';
+      'Эта задача появится также в календаре и виджете Echoes Calendar в день срока.';
 
   @override
   String get addToCalendarNeedsSync => 'Требуются аккаунт, реле и срок';

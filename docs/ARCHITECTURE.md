@@ -1,6 +1,6 @@
-# Kairos architecture
+# Echoes Tasks architecture
 
-Kairos follows four invariants:
+Echoes Tasks follows four invariants:
 
 1. A task mutation succeeds locally before any network operation begins.
 2. No task content leaves the device without NIP-44 encryption.
@@ -62,22 +62,22 @@ rebuilt on every app open and again after a relay sync.
 Failure is always non-fatal. A denied notification or exact-alarm permission
 costs the user a reminder, never their data: the task saves either way.
 
-## Astraea calendar integration
+## Echoes Calendar calendar integration
 
 A task with a due date can also appear in the calendar — and the home-screen
-widget — of Astraea, the sibling calendar app, without the two apps sharing
+widget — of Echoes Calendar, the sibling calendar app, without the two apps sharing
 anything locally.
 
-Kairos sends the event locally on Android as well as publishing it to Nostr.
+Echoes Tasks sends the event locally on Android as well as publishing it to Nostr.
 The local message is an explicit, versioned JSON instruction containing the
-event and a notification command; Astraea writes it through its normal local
+event and a notification command; Echoes Calendar writes it through its normal local
 store and must deduplicate the notification. See
 `docs/ASTRAEA_LOCAL_PROTOCOL.md` for the receiver contract. The relays remain
-the durable cross-device path. Astraea stores its calendar as kind-30078
+the durable cross-device path. Echoes Calendar stores its calendar as kind-30078
 (NIP-78 application data) parameterized-replaceable events under the
-`d` tag `epochs:<uuid>`, NIP-44 self-encrypted with the account's key. Kairos
+`d` tag `epochs:<uuid>`, NIP-44 self-encrypted with the account's key. Echoes Tasks
 holds that same key, so `AstraeaCalendarMirror` can write an event in exactly
-that shape. Astraea's next sync pulls it like any other event, saves it, and
+that shape. Echoes Calendar's next sync pulls it like any other event, saves it, and
 redraws its widgets from that local copy — which is why the widget requirement
 needs no code here at all.
 
@@ -89,9 +89,9 @@ Design points worth stating:
 - **Deterministic coordinate.** The `d` tag is derived from the task id, so an
   edited task replaces its own calendar event instead of accumulating copies,
   and no extra state has to be kept in sync to find it again.
-- **One-way.** Kairos never reads Astraea's events. A mirror that cannot read
+- **One-way.** Echoes Tasks never reads Echoes Calendar's events. A mirror that cannot read
   cannot corrupt the user's calendar. The cost is that an edit made to the
-  mirrored event inside Astraea is overwritten the next time the task changes
+  mirrored event inside Echoes Calendar is overwritten the next time the task changes
   in Kairos: the task is the source of truth for its own mirror.
 - **Non-fatal and retryable.** The calendar entry is written after the task is
   already safely on the relays, and a failure is logged rather than propagated.

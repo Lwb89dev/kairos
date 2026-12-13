@@ -59,7 +59,7 @@ class AppLocalizationsFi extends AppLocalizations {
   String get sectionSupport => 'Tuki';
 
   @override
-  String get supportKairosTitle => 'Tue Kairosta';
+  String get supportKairosTitle => 'Tue Echoes Tasksia';
 
   @override
   String lightningAddressCopied(String address) {
@@ -203,7 +203,7 @@ class AppLocalizationsFi extends AppLocalizations {
 
   @override
   String get relaySetupBody =>
-      'Relayt tallentavat salatut tehtävät synkronointia varten Kairosin kanssa muilla laitteillasi. Lisää yksi tai useampi tai jätä tämä tyhjäksi ja määritä synkronointi myöhemmin.';
+      'Relayt tallentavat salatut tehtävät synkronointia varten Echoes Tasksin kanssa muilla laitteillasi. Lisää yksi tai useampi tai jätä tämä tyhjäksi ja määritä synkronointi myöhemmin.';
 
   @override
   String get relaySettingsLoadError => 'Relay-asetuksia ei voitu ladata.';
@@ -382,7 +382,7 @@ class AppLocalizationsFi extends AppLocalizations {
 
   @override
   String get storageFailureMessage =>
-      'Kairos ei voinut avata salattua paikallista tietokantaansa. Käynnistä sovellus uudelleen. Älä tyhjennä sovelluksen tietoja; jos ongelma jatkuu, ilmoita siitä yksityisesti.';
+      'Echoes Tasks ei voinut avata salattua paikallista tietokantaansa. Käynnistä sovellus uudelleen. Älä tyhjennä sovelluksen tietoja; jos ongelma jatkuu, ilmoita siitä yksityisesti.';
 
   @override
   String get remindersLabel => 'Muistutukset';
@@ -447,11 +447,11 @@ class AppLocalizationsFi extends AppLocalizations {
   String get sectionReminders => 'Muistutukset';
 
   @override
-  String get addToCalendarTitle => 'Lisää Astraean kalenteriin';
+  String get addToCalendarTitle => 'Lisää Echoes Calendarin kalenteriin';
 
   @override
   String get addToCalendarSubtitle =>
-      'Tämä tehtävä näkyy määräpäivänä myös Astraean kalenterissa ja widgetissä.';
+      'Tämä tehtävä näkyy määräpäivänä myös Echoes Calendarin kalenterissa ja widgetissä.';
 
   @override
   String get addToCalendarNeedsSync => 'Vaatii tilin, releen ja määräajan';

@@ -1,6 +1,6 @@
 # Code of conduct
 
-The Kairos project welcomes constructive participation from people of all
+The Echoes Tasks project welcomes constructive participation from people of all
 backgrounds and experience levels.
 
 Participants are expected to communicate respectfully, assume good faith,

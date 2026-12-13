@@ -87,7 +87,7 @@ class MainActivity : FlutterActivity() {
 
     private fun copySensitive(value: String) {
         val clipboard = getSystemService(Context.CLIPBOARD_SERVICE) as ClipboardManager
-        val clip = ClipData.newPlainText("Kairos private key", value)
+        val clip = ClipData.newPlainText("Echoes Tasks private key", value)
         if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.N) {
             clip.description.extras = PersistableBundle().apply {
                 if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.TIRAMISU) {
@@ -129,7 +129,7 @@ class MainActivity : FlutterActivity() {
             }
         }
         throw lastError ?: android.content.ActivityNotFoundException(
-            "Astraea is not installed"
+            "Echoes Calendar is not installed"
         )
     }
 }

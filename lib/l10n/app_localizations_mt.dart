@@ -58,7 +58,7 @@ class AppLocalizationsMt extends AppLocalizations {
   String get sectionSupport => 'Appoġġ';
 
   @override
-  String get supportKairosTitle => 'Appoġġja lil Kairos';
+  String get supportKairosTitle => 'Appoġġja lil Echoes Tasks';
 
   @override
   String lightningAddressCopied(String address) {
@@ -203,7 +203,7 @@ class AppLocalizationsMt extends AppLocalizations {
 
   @override
   String get relaySetupBody =>
-      'Ir-relays jaħżnu kompiti kriptati għas-sinkronizzazzjoni ma\' Kairos fuq l-apparati l-oħra tiegħek. Żid wieħed jew aktar, jew ħalliha vojta u kkonfigura s-sinkronizzazzjoni aktar tard.';
+      'Ir-relays jaħżnu kompiti kriptati għas-sinkronizzazzjoni ma\' Echoes Tasks fuq l-apparati l-oħra tiegħek. Żid wieħed jew aktar, jew ħalliha vojta u kkonfigura s-sinkronizzazzjoni aktar tard.';
 
   @override
   String get relaySettingsLoadError =>
@@ -383,7 +383,7 @@ class AppLocalizationsMt extends AppLocalizations {
 
   @override
   String get storageFailureMessage =>
-      'Kairos ma setax jiftaħ id-database lokali kriptata tiegħu. Erġa\' ibda l-app. Tħassarx id-dejta tal-app; jekk il-problema tippersisti, irrapportaha b\'mod privat.';
+      'Echoes Tasks ma setax jiftaħ id-database lokali kriptata tiegħu. Erġa\' ibda l-app. Tħassarx id-dejta tal-app; jekk il-problema tippersisti, irrapportaha b\'mod privat.';
 
   @override
   String get remindersLabel => 'Tfakkiriet';
@@ -458,11 +458,11 @@ class AppLocalizationsMt extends AppLocalizations {
   String get sectionReminders => 'Tfakkiriet';
 
   @override
-  String get addToCalendarTitle => 'Żid mal-kalendarju Astraea';
+  String get addToCalendarTitle => 'Żid mal-kalendarju Echoes Calendar';
 
   @override
   String get addToCalendarSubtitle =>
-      'Dan il-kompitu jidher ukoll fil-kalendarju u fil-widget ta’ Astraea, fil-jum tal-iskadenza.';
+      'Dan il-kompitu jidher ukoll fil-kalendarju u fil-widget ta’ Echoes Calendar, fil-jum tal-iskadenza.';
 
   @override
   String get addToCalendarNeedsSync =>

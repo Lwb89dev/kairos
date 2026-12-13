@@ -1,4 +1,8 @@
-# Kairos
+<p align="center">
+  <img src="assets/icon/icon.png" alt="Echoes Tasks app icon" width="120" height="120">
+</p>
+
+# Echoes Tasks
 
 [![CI](https://img.shields.io/badge/CI-flutter%20analyze%20%2B%20test-blue)](.github/workflows/ci.yml)
 [![License: GPL-3.0-or-later](https://img.shields.io/badge/License-GPL--3.0--or--later-green.svg)](LICENSE)
@@ -8,18 +12,18 @@
 **Offline-first, end-to-end encrypted tasks — synced privately over
 [Nostr](https://nostr.com), on your terms.**
 
-Kairos is a task manager that treats the network as optional. Every task is
+Echoes Tasks (formerly *Kairos*) is a task manager that treats the network as optional. Every task is
 written to an encrypted local database before anything touches the network, and
 the app is fully usable with no account and no connection at all. When you do
 sign in and pick relays, the entire task — title, notes, due date, tags,
 priority — is NIP-44 encrypted to your own key before it leaves the device.
 Relay operators only ever see ciphertext and an opaque identifier.
 
-It is the task app of the **Echoes ecosystem**: one Nostr identity across
+It is the task app of the **Echoes suite**: one Nostr identity across
 notes, calendar and tasks, with no server of ours anywhere in the picture. A
-task you schedule for a future day can show up in the
-[Astraea](https://github.com/Lwb89dev/astraea) calendar and its home-screen
-widget — see [Ecosystem](#ecosystem).
+task you schedule for a future day can show up in
+[Echoes Calendar](https://github.com/Lwb89dev/astraea) and its home-screen
+widget — see [The Echoes Suite](#the-echoes-suite).
 
 ## Features
 
@@ -28,13 +32,13 @@ widget — see [Ecosystem](#ecosystem).
 - **Encrypted in transit**: NIP-44 encrypted kind `30789` parameterized-replaceable events. No cleartext titles, dates, statuses or tags ever reach a relay.
 - **Your identity, your relays**: Nostr identity via imported/generated key or [Amber](https://github.com/greenart7c3/Amber) (NIP-55) on Android. Fresh installs contact no relay by default.
 - **Reminders**: a task with a due date can carry several notifications, from "at the due time" up to a day ahead. They are scheduled with the operating system when the task is saved — nothing polls, nothing runs in the background — and they travel with the task to the account's other devices.
-- **Astraea calendar**: a dated task can be published as an event in [Astraea](https://github.com/Lwb89dev/astraea), the sibling calendar app, so it shows up there in the calendar and the home-screen widget. Opt-in per task. Kairos also sends an explicit same-device instruction on Android/Linux; Nostr remains the durable cross-device path.
+- **Echoes Calendar integration**: a dated task can be published as an event in [Echoes Calendar](https://github.com/Lwb89dev/astraea), the sibling calendar app, so it shows up there in the calendar and the home-screen widget. Opt-in per task. Echoes Tasks also sends an explicit same-device instruction on Android/Linux; Nostr remains the durable cross-device path.
 - **Self-hosted relays**: relays on your own network can be added to the ordinary relay list as well as to the dedicated home-relay slot. Plaintext `ws://` is accepted only towards a private, loopback or `.local` address — where the traffic never leaves your network — and always refused towards a public host.
 - **27 languages**: full localization (all EU official languages plus Japanese, Russian and Chinese), switchable at runtime from Settings.
 - **Hardened transport**: authenticated relay input (NIP-01 event ID and Schnorr signature verified before decryption), bounded fetches, capped relay fan-out (12 endpoints), no automatic reconnect loops.
 - **Safe deletion**: encrypted tombstone plus a NIP-09 request for the preceding revision.
 - **Light, dark and system themes** — dark by default.
-- **No ads, no analytics, no telemetry, no Kairos-operated server.**
+- **No ads, no analytics, no telemetry, no Echoes-operated server.**
 
 Everything above works with no account at all. Signing in only adds
 synchronization.
@@ -53,55 +57,56 @@ synchronization.
 ## How synchronization works
 
 1. Every mutation is committed to the encrypted local database first.
-2. With a Nostr account and at least one selected relay, Kairos NIP-44 encrypts the complete task JSON to the user's own identity.
-3. Kairos signs and publishes a kind `30789` event under a stable `d` tag.
+2. With a Nostr account and at least one selected relay, Echoes Tasks NIP-44 encrypts the complete task JSON to the user's own identity.
+3. Echoes Tasks signs and publishes a kind `30789` event under a stable `d` tag.
 4. Every configured relay, including the personal home relay, must acknowledge the event before the revision is marked synchronized.
 5. Pulls are limited by time, event size/count and aggregate bytes; valid events are merged last-write-wins by `updatedAt`.
 6. Amber sessions synchronize only after an explicit user gesture, avoiding surprise signer prompts.
 
 The stable wire prefix remains `checkmarks:` so tasks published by pre-rename
 versions are not orphaned. The Android `applicationId` likewise remains
-`dev.echoes.checkmarks` to preserve the upgrade path and local data; the app
-label, Dart package, native namespace, Linux ID and visible branding are Kairos.
+`dev.echoes.checkmarks` and the repository/package slug remains `kairos` to
+preserve the upgrade path and local data; the app label and visible branding
+are **Echoes Tasks**.
 
-## Ecosystem
+## The Echoes Suite
 
-Kairos, [Echoes](https://github.com/Lwb89dev/echoes) and
-[Astraea](https://github.com/Lwb89dev/astraea) are three apps built on the same
+Echoes Tasks, [Echoes Notes](https://github.com/Lwb89dev/echoes) and
+[Echoes Calendar](https://github.com/Lwb89dev/astraea) are three apps built on the same
 foundation: your notes, your calendar and your tasks, each offline-first, each
 NIP-44 encrypted to your own key, none of them talking to a server we operate.
 
 | App | What it holds | Nostr kind | `d` tag namespace |
 | --- | --- | --- | --- |
-| [Echoes](https://github.com/Lwb89dev/echoes) | Notes, checklists, voice memos, images | `30078` | its own |
-| [Astraea](https://github.com/Lwb89dev/astraea) | Calendar events | `30078` | `epochs:` |
-| **Kairos** | Tasks | `30789` | `checkmarks:` |
+| [Echoes Notes](https://github.com/Lwb89dev/echoes) | Notes, checklists, voice memos, images | `30078` | its own |
+| [Echoes Calendar](https://github.com/Lwb89dev/astraea) | Calendar events | `30078` | `epochs:` |
+| **Echoes Tasks** | Tasks | `30789` | `checkmarks:` |
 
 ### One identity, three apps
 
 All three sign in with the same Nostr key — imported, generated, or held
 outside every app by [Amber](https://github.com/greenart7c3/Amber) (NIP-55).
-With Amber you authenticate once for the whole ecosystem and no app ever sees
+With Amber you authenticate once for the whole suite and no app ever sees
 the private key. Point them at the same relays and your notes, calendar and
 tasks all sync through infrastructure you chose, independently of one another:
 each app reads only its own namespace, so they can share a key and a relay set
 without ever seeing each other's data.
 
-### Tasks in the Astraea calendar
+### Tasks in Echoes Calendar
 
-A task with a due date can be published as an Astraea calendar event, so a
-deadline you set in Kairos also appears in Astraea's calendar and its
+A task with a due date can be published as an Echoes Calendar event, so a
+deadline you set in Echoes Tasks also appears in Echoes Calendar and its
 home-screen widget on the day it falls. Enable it per task from the editor.
 
-When both apps are installed on Android, Kairos also sends Astraea a local,
+When both apps are installed on Android, Echoes Tasks also sends Echoes Calendar a local,
 versioned upsert instruction immediately, including an explicit notification
 request. **The relays remain the durable integration point**:
-Kairos writes an event in exactly the shape Astraea already reads
+Echoes Tasks writes an event in exactly the shape Echoes Calendar already reads
 (kind `30078`, `d` tag `epochs:<task-id>`, NIP-44 encrypted with the account
-key it also holds), and Astraea's next sync picks it up like any other event.
+key it also holds), and Echoes Calendar's next sync picks it up like any other event.
 Its widgets are drawn from its own local store, so they update on their own.
 The local receiver contract is documented in
-[`docs/ASTRAEA_LOCAL_PROTOCOL.md`](docs/ASTRAEA_LOCAL_PROTOCOL.md); if Astraea
+[`docs/ASTRAEA_LOCAL_PROTOCOL.md`](docs/ASTRAEA_LOCAL_PROTOCOL.md); if Echoes Calendar
 is unavailable, the task and its Nostr mirror are unaffected.
 
 The mirror is deliberately one-way and opt-in per task:
@@ -110,9 +115,9 @@ The mirror is deliberately one-way and opt-in per task:
   the device is that it does not reach a relay.
 - The calendar coordinate is derived from the task id, so editing a task
   replaces its own calendar entry instead of piling up duplicates.
-- Kairos never *reads* your calendar. A mirror that cannot read cannot corrupt
-  it. The trade-off: editing the mirrored event inside Astraea is overwritten
-  next time the task changes in Kairos — the task owns its own mirror.
+- Echoes Tasks never *reads* your calendar. A mirror that cannot read cannot corrupt
+  it. The trade-off: editing the mirrored event inside Echoes Calendar is overwritten
+  next time the task changes in Echoes Tasks — the task owns its own mirror.
 - Removing the task, or unticking the option, retracts the calendar event.
 
 ### Shared design
@@ -125,7 +130,7 @@ carrying to the others.
 
 ## Localization
 
-Kairos ships in 27 languages: Bulgarian, Croatian, Czech, Danish, Dutch,
+Echoes Tasks ships in 27 languages: Bulgarian, Croatian, Czech, Danish, Dutch,
 English, Estonian, Finnish, French, German, Greek, Hungarian, Irish, Italian,
 Japanese, Latvian, Lithuanian, Maltese, Polish, Portuguese, Romanian, Russian,
 Simplified Chinese, Slovak, Slovenian, Spanish and Swedish.
@@ -226,7 +231,7 @@ identity:
 keytool -genkeypair -v \
   -keystore ~/.android-keystores/kairos-release.jks \
   -alias kairos -keyalg RSA -keysize 4096 -validity 10000 \
-  -storetype PKCS12 -dname "CN=Kairos, O=YourName, C=XX"
+  -storetype PKCS12 -dname "CN=Echoes Tasks, O=YourName, C=XX"
 
 cp android/key.properties.example android/key.properties
 # then point storeFile at the keystore and fill in the passwords
@@ -249,7 +254,7 @@ lib/models/       Task, identity, profile and sync configuration
 lib/providers/    Riverpod state and application orchestration
 lib/screens/      Task list/editor/details, onboarding and settings
 lib/services/     Encrypted storage, Nostr transport, sync, reminders,
-                  Astraea calendar mirror
+                  Echoes Calendar mirror
 lib/utils/        NIP-44, validation, formatting and colors
 android/          Hardened Android host and launcher resources
 linux/            Linux desktop runner
@@ -266,10 +271,10 @@ public issue containing real data.
 
 ## Support
 
-If Kairos is useful to you, you can support development with a Lightning
+If Echoes Tasks is useful to you, you can support development with a Lightning
 donation from **Settings → Support**, or directly to `lwb89@blink.sv`. ⚡
 
 ## License
 
-Kairos is free software, licensed under the
+Echoes Tasks is free software, licensed under the
 [GNU General Public License v3.0 or later](LICENSE).

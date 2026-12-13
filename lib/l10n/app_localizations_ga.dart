@@ -59,7 +59,7 @@ class AppLocalizationsGa extends AppLocalizations {
   String get sectionSupport => 'Tacaíocht';
 
   @override
-  String get supportKairosTitle => 'Tacaigh le Kairos';
+  String get supportKairosTitle => 'Tacaigh le Echoes Tasks';
 
   @override
   String lightningAddressCopied(String address) {
@@ -203,7 +203,7 @@ class AppLocalizationsGa extends AppLocalizations {
 
   @override
   String get relaySetupBody =>
-      'Stórálann relays tascanna criptithe le haghaidh sioncrónaithe le Kairos ar do ghléasanna eile. Cuir ceann amháin nó níos mó leis, nó fág folamh é agus cumraigh sioncrónú níos déanaí.';
+      'Stórálann relays tascanna criptithe le haghaidh sioncrónaithe le Echoes Tasks ar do ghléasanna eile. Cuir ceann amháin nó níos mó leis, nó fág folamh é agus cumraigh sioncrónú níos déanaí.';
 
   @override
   String get relaySettingsLoadError =>
@@ -384,7 +384,7 @@ class AppLocalizationsGa extends AppLocalizations {
 
   @override
   String get storageFailureMessage =>
-      'Níorbh fhéidir le Kairos a bhunachar sonraí áitiúil criptithe a oscailt. Atosaigh an aip. Ná glan sonraí na haipe; má leanann an fhadhb, tuairiscigh í go príobháideach.';
+      'Níorbh fhéidir le Echoes Tasks a bhunachar sonraí áitiúil criptithe a oscailt. Atosaigh an aip. Ná glan sonraí na haipe; má leanann an fhadhb, tuairiscigh í go príobháideach.';
 
   @override
   String get remindersLabel => 'Meabhrúcháin';
@@ -459,11 +459,11 @@ class AppLocalizationsGa extends AppLocalizations {
   String get sectionReminders => 'Meabhrúcháin';
 
   @override
-  String get addToCalendarTitle => 'Cuir le féilire Astraea';
+  String get addToCalendarTitle => 'Cuir le féilire Echoes Calendar';
 
   @override
   String get addToCalendarSubtitle =>
-      'Taispeántar an tasc seo i bhféilire agus i ngiuirléid Astraea freisin, ar lá an spriocdháta.';
+      'Taispeántar an tasc seo i bhféilire agus i ngiuirléid Echoes Calendar freisin, ar lá an spriocdháta.';
 
   @override
   String get addToCalendarNeedsSync =>

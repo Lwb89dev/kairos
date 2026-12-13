@@ -16,7 +16,7 @@
   "sectionLanguage": "Jezik",
   "langSystem": "Sustav",
   "sectionSupport": "Podrška",
-  "supportKairosTitle": "Podrži Kairos",
+  "supportKairosTitle": "Podrži Echoes Tasks",
   "lightningAddressCopied": "Nije pronađen Lightning novčanik — adresa je kopirana: {address}",
   "@lightningAddressCopied": {
     "placeholders": {
@@ -78,7 +78,7 @@
   "loginPageTitle": "Prijavite se za sinkronizaciju šifriranih zadataka",
   "loginPageBody": "Koristite Nostr identitet za neobaveznu sinkronizaciju na više uređaja ili nastavite bez računa i zadržite sve lokalno.",
   "relaySetupTitle": "Odaberite svoje releje",
-  "relaySetupBody": "Releji pohranjuju šifrirane zadatke radi sinkronizacije s Kairosom na vašim drugim uređajima. Dodajte jedan ili više, ili ostavite prazno i konfigurirajte sinkronizaciju kasnije.",
+  "relaySetupBody": "Releji pohranjuju šifrirane zadatke radi sinkronizacije s Echoes Tasks na vašim drugim uređajima. Dodajte jedan ili više, ili ostavite prazno i konfigurirajte sinkronizaciju kasnije.",
   "relaySettingsLoadError": "Postavke releja nije bilo moguće učitati.",
   "taskGoneMessage": "Ovaj zadatak više ne postoji.",
   "taskDetailsTitle": "Zadatak",
@@ -157,7 +157,7 @@
   "importKeyButton": "Uvezi postojeći ključ",
   "importKeyFieldLabel": "nsec ili hex privatni ključ",
   "importButton": "Uvezi",
-  "storageFailureMessage": "Kairos nije mogao otvoriti svoju šifriranu lokalnu bazu podataka. Ponovno pokrenite aplikaciju. Ne brišite podatke aplikacije; ako se problem nastavi, prijavite ga privatno.",
+  "storageFailureMessage": "Echoes Tasks nije mogao otvoriti svoju šifriranu lokalnu bazu podataka. Ponovno pokrenite aplikaciju. Ne brišite podatke aplikacije; ako se problem nastavi, prijavite ga privatno.",
   "remindersLabel": "Podsjetnici",
   "addReminderButton": "Dodaj podsjetnik",
   "remindersNeedDueDate": "Postavi rok da bi mogao dodati podsjetnike",
@@ -170,7 +170,7 @@
   "notificationsTitle": "Podsjetnici na zadatke",
   "notificationsSubtitle": "Obavijesti me prije roka zadatka",
   "sectionReminders": "Podsjetnici",
-  "addToCalendarTitle": "Dodaj u Astraea kalendar",
-  "addToCalendarSubtitle": "Ovaj se zadatak na dan roka pojavljuje i u Astraeinu kalendaru i widgetu.",
+  "addToCalendarTitle": "Dodaj u Echoes Calendar kalendar",
+  "addToCalendarSubtitle": "Ovaj se zadatak na dan roka pojavljuje i u Echoes Calendar kalendaru i widgetu.",
   "addToCalendarNeedsSync": "Potreban je račun, relej i rok"
 }

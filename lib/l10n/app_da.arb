@@ -16,7 +16,7 @@
   "sectionLanguage": "Sprog",
   "langSystem": "System",
   "sectionSupport": "Support",
-  "supportKairosTitle": "Støt Kairos",
+  "supportKairosTitle": "Støt Echoes Tasks",
   "lightningAddressCopied": "Ingen Lightning-wallet fundet — adresse kopieret: {address}",
   "@lightningAddressCopied": {
     "placeholders": {
@@ -78,7 +78,7 @@
   "loginPageTitle": "Log ind for at synkronisere dine krypterede opgaver",
   "loginPageBody": "Brug en Nostr-identitet til valgfri synkronisering på tværs af enheder, eller fortsæt uden en konto og behold alt lokalt.",
   "relaySetupTitle": "Vælg dine relæer",
-  "relaySetupBody": "Relæer gemmer krypterede opgaver til synkronisering med Kairos på dine andre enheder. Tilføj et eller flere, eller lad dette stå tomt og konfigurér synkronisering senere.",
+  "relaySetupBody": "Relæer gemmer krypterede opgaver til synkronisering med Echoes Tasks på dine andre enheder. Tilføj et eller flere, eller lad dette stå tomt og konfigurér synkronisering senere.",
   "relaySettingsLoadError": "Kunne ikke indlæse relæindstillingerne.",
   "taskGoneMessage": "Denne opgave findes ikke længere.",
   "taskDetailsTitle": "Opgave",
@@ -157,7 +157,7 @@
   "importKeyButton": "Importer en eksisterende nøgle",
   "importKeyFieldLabel": "nsec eller hexadecimal privat nøgle",
   "importButton": "Importer",
-  "storageFailureMessage": "Kairos kunne ikke åbne sin krypterede lokale database. Genstart appen. Ryd ikke appdata; hvis problemet fortsætter, så rapporter det privat.",
+  "storageFailureMessage": "Echoes Tasks kunne ikke åbne sin krypterede lokale database. Genstart appen. Ryd ikke appdata; hvis problemet fortsætter, så rapporter det privat.",
   "remindersLabel": "Påmindelser",
   "addReminderButton": "Tilføj påmindelse",
   "remindersNeedDueDate": "Angiv en forfaldsdato for at tilføje påmindelser",
@@ -170,7 +170,7 @@
   "notificationsTitle": "Opgavepåmindelser",
   "notificationsSubtitle": "Giv mig besked, før en opgave forfalder",
   "sectionReminders": "Påmindelser",
-  "addToCalendarTitle": "Føj til Astraea-kalender",
-  "addToCalendarSubtitle": "Denne opgave vises også i Astraeas kalender og widget på forfaldsdagen.",
+  "addToCalendarTitle": "Føj til Echoes Calendar",
+  "addToCalendarSubtitle": "Denne opgave vises også i Echoes Calendar og dens widget på forfaldsdagen.",
   "addToCalendarNeedsSync": "Kræver en konto, et relay og en forfaldsdato"
 }

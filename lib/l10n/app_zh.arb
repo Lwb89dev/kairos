@@ -16,7 +16,7 @@
   "sectionLanguage": "语言",
   "langSystem": "系统",
   "sectionSupport": "支持",
-  "supportKairosTitle": "支持 Kairos",
+  "supportKairosTitle": "支持 Echoes Tasks",
   "lightningAddressCopied": "未找到闪电钱包 — 地址已复制：{address}",
   "@lightningAddressCopied": {
     "placeholders": {
@@ -78,7 +78,7 @@
   "loginPageTitle": "登录以同步您的加密任务",
   "loginPageBody": "使用 Nostr 身份进行可选的多设备同步，或不使用账户继续，将所有内容保留在本地。",
   "relaySetupTitle": "选择您的中继服务器",
-  "relaySetupBody": "中继服务器存储加密任务，用于与您其他设备上的 Kairos 同步。可添加一个或多个，也可留空稍后再配置同步。",
+  "relaySetupBody": "中继服务器存储加密任务，用于与您其他设备上的 Echoes Tasks 同步。可添加一个或多个，也可留空稍后再配置同步。",
   "relaySettingsLoadError": "无法加载中继服务器设置。",
   "taskGoneMessage": "此任务已不存在。",
   "taskDetailsTitle": "任务",
@@ -157,7 +157,7 @@
   "importKeyButton": "导入现有密钥",
   "importKeyFieldLabel": "nsec 或十六进制私钥",
   "importButton": "导入",
-  "storageFailureMessage": "Kairos 无法打开其本地加密数据库。请重启应用。请勿清除应用数据；如果问题持续存在，请私下反馈。",
+  "storageFailureMessage": "Echoes Tasks 无法打开其本地加密数据库。请重启应用。请勿清除应用数据；如果问题持续存在，请私下反馈。",
   "remindersLabel": "提醒",
   "addReminderButton": "添加提醒",
   "remindersNeedDueDate": "设置截止日期后才能添加提醒",
@@ -170,7 +170,7 @@
   "notificationsTitle": "任务提醒",
   "notificationsSubtitle": "在任务截止前通知我",
   "sectionReminders": "提醒",
-  "addToCalendarTitle": "添加到 Astraea 日历",
-  "addToCalendarSubtitle": "该任务也会在截止当天显示在 Astraea 的日历和小组件中。",
+  "addToCalendarTitle": "添加到 Echoes Calendar 日历",
+  "addToCalendarSubtitle": "该任务也会在截止当天显示在 Echoes Calendar 的日历和小组件中。",
   "addToCalendarNeedsSync": "需要账户、中继和截止日期"
 }

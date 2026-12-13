@@ -58,7 +58,7 @@ class AppLocalizationsLv extends AppLocalizations {
   String get sectionSupport => 'Atbalsts';
 
   @override
-  String get supportKairosTitle => 'Atbalsti Kairos';
+  String get supportKairosTitle => 'Atbalsti Echoes Tasks';
 
   @override
   String lightningAddressCopied(String address) {
@@ -203,7 +203,7 @@ class AppLocalizationsLv extends AppLocalizations {
 
   @override
   String get relaySetupBody =>
-      'Releja serveri glabā šifrētus uzdevumus sinhronizācijai ar Kairos jūsu citās ierīcēs. Pievienojiet vienu vai vairākus, vai atstājiet tukšu un konfigurējiet sinhronizāciju vēlāk.';
+      'Releja serveri glabā šifrētus uzdevumus sinhronizācijai ar Echoes Tasks jūsu citās ierīcēs. Pievienojiet vienu vai vairākus, vai atstājiet tukšu un konfigurējiet sinhronizāciju vēlāk.';
 
   @override
   String get relaySettingsLoadError =>
@@ -382,7 +382,7 @@ class AppLocalizationsLv extends AppLocalizations {
 
   @override
   String get storageFailureMessage =>
-      'Kairos neizdevās atvērt savu šifrēto lokālo datubāzi. Restartējiet lietotni. Nedzēsiet lietotnes datus; ja problēma turpinās, ziņojiet par to privāti.';
+      'Echoes Tasks neizdevās atvērt savu šifrēto lokālo datubāzi. Restartējiet lietotni. Nedzēsiet lietotnes datus; ja problēma turpinās, ziņojiet par to privāti.';
 
   @override
   String get remindersLabel => 'Atgādinājumi';
@@ -451,11 +451,11 @@ class AppLocalizationsLv extends AppLocalizations {
   String get sectionReminders => 'Atgādinājumi';
 
   @override
-  String get addToCalendarTitle => 'Pievienot Astraea kalendāram';
+  String get addToCalendarTitle => 'Pievienot Echoes Calendar kalendāram';
 
   @override
   String get addToCalendarSubtitle =>
-      'Šis uzdevums termiņa dienā parādās arī Astraea kalendārā un logrīkā.';
+      'Šis uzdevums termiņa dienā parādās arī Echoes Calendar kalendārā un logrīkā.';
 
   @override
   String get addToCalendarNeedsSync => 'Nepieciešams konts, relejs un termiņš';

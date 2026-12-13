@@ -247,7 +247,7 @@ abstract class AppLocalizations {
   /// No description provided for @supportKairosTitle.
   ///
   /// In en, this message translates to:
-  /// **'Support Kairos'**
+  /// **'Support Echoes Tasks'**
   String get supportKairosTitle;
 
   /// No description provided for @lightningAddressCopied.
@@ -493,7 +493,7 @@ abstract class AppLocalizations {
   /// No description provided for @relaySetupBody.
   ///
   /// In en, this message translates to:
-  /// **'Relays store encrypted tasks for synchronization with Kairos on your other devices. Add one or more, or leave this empty and configure sync later.'**
+  /// **'Relays store encrypted tasks for synchronization with Echoes Tasks on your other devices. Add one or more, or leave this empty and configure sync later.'**
   String get relaySetupBody;
 
   /// No description provided for @relaySettingsLoadError.
@@ -823,7 +823,7 @@ abstract class AppLocalizations {
   /// No description provided for @storageFailureMessage.
   ///
   /// In en, this message translates to:
-  /// **'Kairos could not open its encrypted local database. Restart the app. Do not clear app data; if the problem persists, report it privately.'**
+  /// **'Echoes Tasks could not open its encrypted local database. Restart the app. Do not clear app data; if the problem persists, report it privately.'**
   String get storageFailureMessage;
 
   /// Section header for a task's reminder list in the editor
@@ -901,13 +901,13 @@ abstract class AppLocalizations {
   /// Editor option publishing the task as a calendar event
   ///
   /// In en, this message translates to:
-  /// **'Add to Astraea calendar'**
+  /// **'Add to Echoes Calendar'**
   String get addToCalendarTitle;
 
   /// Explanation under the Astraea calendar option
   ///
   /// In en, this message translates to:
-  /// **'This task also appears in Astraea\'s calendar and widget, on the day it is due.'**
+  /// **'This task also appears in Echoes Calendar and its widget, on the day it is due.'**
   String get addToCalendarSubtitle;
 
   /// Explains why the Astraea calendar option is unavailable

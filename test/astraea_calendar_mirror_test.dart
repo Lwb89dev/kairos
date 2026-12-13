@@ -227,7 +227,7 @@ void main() {
       );
       final json =
           jsonDecode(nostr.published.single.content) as Map<String, dynamic>;
-      expect(json['description'], contains('Kairos task'));
+      expect(json['description'], contains('Task from Echoes Tasks'));
       expect(json['description'], contains('Account 12345'));
     });
 

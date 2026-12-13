@@ -16,7 +16,7 @@
   "sectionLanguage": "Lingua",
   "langSystem": "Sistema",
   "sectionSupport": "Supporto",
-  "supportKairosTitle": "Sostieni Kairos",
+  "supportKairosTitle": "Sostieni Echoes Tasks",
   "lightningAddressCopied": "Nessun wallet Lightning trovato — indirizzo copiato: {address}",
   "@lightningAddressCopied": {
     "placeholders": {
@@ -78,7 +78,7 @@
   "loginPageTitle": "Accedi per sincronizzare le tue attività crittografate",
   "loginPageBody": "Usa un'identità Nostr per la sincronizzazione facoltativa multi-dispositivo, oppure continua senza account e mantieni tutto locale.",
   "relaySetupTitle": "Scegli i tuoi relay",
-  "relaySetupBody": "I relay conservano le attività crittografate per la sincronizzazione con Kairos sui tuoi altri dispositivi. Aggiungine uno o più, oppure lascia vuoto e configura la sincronizzazione più tardi.",
+  "relaySetupBody": "I relay conservano le attività crittografate per la sincronizzazione con Echoes Tasks sui tuoi altri dispositivi. Aggiungine uno o più, oppure lascia vuoto e configura la sincronizzazione più tardi.",
   "relaySettingsLoadError": "Impossibile caricare le impostazioni dei relay.",
   "taskGoneMessage": "Questa attività non esiste più.",
   "taskDetailsTitle": "Attività",
@@ -157,7 +157,7 @@
   "importKeyButton": "Importa una chiave esistente",
   "importKeyFieldLabel": "nsec o chiave privata esadecimale",
   "importButton": "Importa",
-  "storageFailureMessage": "Kairos non è riuscito ad aprire il proprio database locale crittografato. Riavvia l'app. Non cancellare i dati dell'app; se il problema persiste, segnalalo in privato.",
+  "storageFailureMessage": "Echoes Tasks non è riuscito ad aprire il proprio database locale crittografato. Riavvia l'app. Non cancellare i dati dell'app; se il problema persiste, segnalalo in privato.",
   "remindersLabel": "Promemoria",
   "addReminderButton": "Aggiungi promemoria",
   "remindersNeedDueDate": "Imposta una scadenza per aggiungere promemoria",
@@ -170,7 +170,7 @@
   "notificationsTitle": "Promemoria dei task",
   "notificationsSubtitle": "Avvisami prima della scadenza di un task",
   "sectionReminders": "Promemoria",
-  "addToCalendarTitle": "Aggiungi al calendario Astraea",
-  "addToCalendarSubtitle": "Questo task compare anche nel calendario e nel widget di Astraea, nel giorno di scadenza.",
+  "addToCalendarTitle": "Aggiungi a Echoes Calendar",
+  "addToCalendarSubtitle": "Questo task compare anche in Echoes Calendar e nel suo widget, nel giorno di scadenza.",
   "addToCalendarNeedsSync": "Richiede un account, un relay e una scadenza"
 }

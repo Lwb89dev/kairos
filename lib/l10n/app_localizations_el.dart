@@ -60,7 +60,7 @@ class AppLocalizationsEl extends AppLocalizations {
   String get sectionSupport => 'Υποστήριξη';
 
   @override
-  String get supportKairosTitle => 'Υποστηρίξτε το Kairos';
+  String get supportKairosTitle => 'Υποστηρίξτε το Echoes Tasks';
 
   @override
   String lightningAddressCopied(String address) {
@@ -205,7 +205,7 @@ class AppLocalizationsEl extends AppLocalizations {
 
   @override
   String get relaySetupBody =>
-      'Τα relays αποθηκεύουν κρυπτογραφημένες εργασίες για συγχρονισμό με το Kairos στις άλλες συσκευές σας. Προσθέστε ένα ή περισσότερα, ή αφήστε το κενό και ρυθμίστε τον συγχρονισμό αργότερα.';
+      'Τα relays αποθηκεύουν κρυπτογραφημένες εργασίες για συγχρονισμό με το Echoes Tasks στις άλλες συσκευές σας. Προσθέστε ένα ή περισσότερα, ή αφήστε το κενό και ρυθμίστε τον συγχρονισμό αργότερα.';
 
   @override
   String get relaySettingsLoadError =>
@@ -387,7 +387,7 @@ class AppLocalizationsEl extends AppLocalizations {
 
   @override
   String get storageFailureMessage =>
-      'Το Kairos δεν μπόρεσε να ανοίξει την κρυπτογραφημένη τοπική βάση δεδομένων του. Επανεκκινήστε την εφαρμογή. Μην διαγράψετε τα δεδομένα της εφαρμογής· αν το πρόβλημα παραμένει, αναφέρετέ το ιδιωτικά.';
+      'Το Echoes Tasks δεν μπόρεσε να ανοίξει την κρυπτογραφημένη τοπική βάση δεδομένων του. Επανεκκινήστε την εφαρμογή. Μην διαγράψετε τα δεδομένα της εφαρμογής· αν το πρόβλημα παραμένει, αναφέρετέ το ιδιωτικά.';
 
   @override
   String get remindersLabel => 'Υπενθυμίσεις';
@@ -454,11 +454,11 @@ class AppLocalizationsEl extends AppLocalizations {
   String get sectionReminders => 'Υπενθυμίσεις';
 
   @override
-  String get addToCalendarTitle => 'Προσθήκη στο ημερολόγιο Astraea';
+  String get addToCalendarTitle => 'Προσθήκη στο ημερολόγιο Echoes Calendar';
 
   @override
   String get addToCalendarSubtitle =>
-      'Αυτή η εργασία εμφανίζεται και στο ημερολόγιο και το widget του Astraea, την ημέρα της προθεσμίας.';
+      'Αυτή η εργασία εμφανίζεται και στο ημερολόγιο και το widget του Echoes Calendar, την ημέρα της προθεσμίας.';
 
   @override
   String get addToCalendarNeedsSync =>

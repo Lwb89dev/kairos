@@ -16,7 +16,7 @@
   "sectionLanguage": "Kieli",
   "langSystem": "Järjestelmä",
   "sectionSupport": "Tuki",
-  "supportKairosTitle": "Tue Kairosta",
+  "supportKairosTitle": "Tue Echoes Tasksia",
   "lightningAddressCopied": "Lightning-lompakkoa ei löytynyt — osoite kopioitu: {address}",
   "@lightningAddressCopied": {
     "placeholders": {
@@ -78,7 +78,7 @@
   "loginPageTitle": "Kirjaudu sisään synkronoidaksesi salatut tehtäväsi",
   "loginPageBody": "Käytä Nostr-identiteettiä valinnaiseen laitteiden väliseen synkronointiin tai jatka ilman tiliä ja pidä kaikki paikallisena.",
   "relaySetupTitle": "Valitse relayt",
-  "relaySetupBody": "Relayt tallentavat salatut tehtävät synkronointia varten Kairosin kanssa muilla laitteillasi. Lisää yksi tai useampi tai jätä tämä tyhjäksi ja määritä synkronointi myöhemmin.",
+  "relaySetupBody": "Relayt tallentavat salatut tehtävät synkronointia varten Echoes Tasksin kanssa muilla laitteillasi. Lisää yksi tai useampi tai jätä tämä tyhjäksi ja määritä synkronointi myöhemmin.",
   "relaySettingsLoadError": "Relay-asetuksia ei voitu ladata.",
   "taskGoneMessage": "Tätä tehtävää ei enää ole olemassa.",
   "taskDetailsTitle": "Tehtävä",
@@ -157,7 +157,7 @@
   "importKeyButton": "Tuo olemassa oleva avain",
   "importKeyFieldLabel": "nsec tai heksadesimaalinen yksityinen avain",
   "importButton": "Tuo",
-  "storageFailureMessage": "Kairos ei voinut avata salattua paikallista tietokantaansa. Käynnistä sovellus uudelleen. Älä tyhjennä sovelluksen tietoja; jos ongelma jatkuu, ilmoita siitä yksityisesti.",
+  "storageFailureMessage": "Echoes Tasks ei voinut avata salattua paikallista tietokantaansa. Käynnistä sovellus uudelleen. Älä tyhjennä sovelluksen tietoja; jos ongelma jatkuu, ilmoita siitä yksityisesti.",
   "remindersLabel": "Muistutukset",
   "addReminderButton": "Lisää muistutus",
   "remindersNeedDueDate": "Aseta määräaika lisätäksesi muistutuksia",
@@ -170,7 +170,7 @@
   "notificationsTitle": "Tehtävämuistutukset",
   "notificationsSubtitle": "Ilmoita ennen tehtävän määräaikaa",
   "sectionReminders": "Muistutukset",
-  "addToCalendarTitle": "Lisää Astraean kalenteriin",
-  "addToCalendarSubtitle": "Tämä tehtävä näkyy määräpäivänä myös Astraean kalenterissa ja widgetissä.",
+  "addToCalendarTitle": "Lisää Echoes Calendarin kalenteriin",
+  "addToCalendarSubtitle": "Tämä tehtävä näkyy määräpäivänä myös Echoes Calendarin kalenterissa ja widgetissä.",
   "addToCalendarNeedsSync": "Vaatii tilin, releen ja määräajan"
 }

@@ -16,7 +16,7 @@
   "sectionLanguage": "Język",
   "langSystem": "Systemowy",
   "sectionSupport": "Wsparcie",
-  "supportKairosTitle": "Wesprzyj Kairos",
+  "supportKairosTitle": "Wesprzyj Echoes Tasks",
   "lightningAddressCopied": "Nie znaleziono portfela Lightning — adres skopiowany: {address}",
   "@lightningAddressCopied": {
     "placeholders": {
@@ -78,7 +78,7 @@
   "loginPageTitle": "Zaloguj się, aby synchronizować swoje zaszyfrowane zadania",
   "loginPageBody": "Użyj tożsamości Nostr do opcjonalnej synchronizacji między urządzeniami lub kontynuuj bez konta i trzymaj wszystko lokalnie.",
   "relaySetupTitle": "Wybierz swoje przekaźniki",
-  "relaySetupBody": "Przekaźniki przechowują zaszyfrowane zadania do synchronizacji z Kairos na Twoich innych urządzeniach. Dodaj jeden lub więcej albo zostaw to pole puste i skonfiguruj synchronizację później.",
+  "relaySetupBody": "Przekaźniki przechowują zaszyfrowane zadania do synchronizacji z Echoes Tasks na Twoich innych urządzeniach. Dodaj jeden lub więcej albo zostaw to pole puste i skonfiguruj synchronizację później.",
   "relaySettingsLoadError": "Nie udało się wczytać ustawień przekaźników.",
   "taskGoneMessage": "To zadanie już nie istnieje.",
   "taskDetailsTitle": "Zadanie",
@@ -157,7 +157,7 @@
   "importKeyButton": "Zaimportuj istniejący klucz",
   "importKeyFieldLabel": "nsec lub klucz prywatny w formacie hex",
   "importButton": "Importuj",
-  "storageFailureMessage": "Kairos nie mógł otworzyć zaszyfrowanej lokalnej bazy danych. Uruchom aplikację ponownie. Nie czyść danych aplikacji; jeśli problem będzie się powtarzał, zgłoś go poufnie.",
+  "storageFailureMessage": "Echoes Tasks nie mógł otworzyć zaszyfrowanej lokalnej bazy danych. Uruchom aplikację ponownie. Nie czyść danych aplikacji; jeśli problem będzie się powtarzał, zgłoś go poufnie.",
   "remindersLabel": "Przypomnienia",
   "addReminderButton": "Dodaj przypomnienie",
   "remindersNeedDueDate": "Ustaw termin, aby dodać przypomnienia",
@@ -170,7 +170,7 @@
   "notificationsTitle": "Przypomnienia o zadaniach",
   "notificationsSubtitle": "Powiadom mnie przed terminem zadania",
   "sectionReminders": "Przypomnienia",
-  "addToCalendarTitle": "Dodaj do kalendarza Astraea",
-  "addToCalendarSubtitle": "To zadanie pojawi się także w kalendarzu i widżecie Astraea, w dniu terminu.",
+  "addToCalendarTitle": "Dodaj do kalendarza Echoes Calendar",
+  "addToCalendarSubtitle": "To zadanie pojawi się także w kalendarzu i widżecie Echoes Calendar, w dniu terminu.",
   "addToCalendarNeedsSync": "Wymaga konta, przekaźnika i terminu"
 }

@@ -58,12 +58,12 @@ void main() {
     // stopping at the header leaves the tile just below the fold, which made
     // this test depend on how many rows happened to precede it.
     await tester.scrollUntilVisible(
-      find.text('Support Kairos'),
+      find.text('Support Echoes Tasks'),
       200,
       scrollable: list,
     );
     expect(find.text('Support'), findsOneWidget);
-    expect(find.text('Support Kairos'), findsOneWidget);
+    expect(find.text('Support Echoes Tasks'), findsOneWidget);
     expect(find.text('lwb89@blink.sv'), findsOneWidget);
   });
 
@@ -92,12 +92,12 @@ void main() {
     await tester.scrollUntilVisible(find.text('Lingua'), 200, scrollable: list);
     expect(find.text('Lingua'), findsOneWidget);
     await tester.scrollUntilVisible(
-      find.text('Sostieni Kairos'),
+      find.text('Sostieni Echoes Tasks'),
       200,
       scrollable: list,
     );
     expect(find.text('Supporto'), findsOneWidget);
-    expect(find.text('Sostieni Kairos'), findsOneWidget);
+    expect(find.text('Sostieni Echoes Tasks'), findsOneWidget);
   });
 
   testWidgets(

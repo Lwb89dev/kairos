@@ -1,8 +1,17 @@
 # Changelog
 
-All notable changes to Kairos are documented in this file. The format is based
+All notable changes to **Echoes Tasks** (formerly *Kairos*) are documented in this file. The format is based
 on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and this project
 adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
+
+## [1.2.0] - 2026-12-13
+
+### Changed
+
+- **Unified Echoes Suite identity**: Renamed the app from **Kairos** to **Echoes Tasks** to form a cohesive productivity suite alongside **Echoes Notes** and **Echoes Calendar**.
+- **New suite-aligned app icon & splash screen**: Redesigned the icon in the Echoes visual style (layered colored sheets, pearlescent squircle, Echoes rainbow ripple motif, and a clean 3-row checklist) with matching adaptive foreground and Android 12 splash screen assets.
+- Updated app titles, launcher labels, onboarding icon and copy, calendar mirror labels, issue templates, and documentation across all 27 supported languages.
+- Preserved the Android `applicationId` (`dev.echoes.checkmarks`), encrypted local database keys, notification channel ID, Nostr kind `30789` / `checkmarks:` wire namespace, and Echoes Calendar local IPC protocol for seamless in-place upgrades with zero data loss.
 
 ## [1.1.0] - 2026-09-29
 
@@ -194,7 +203,8 @@ First public release.
 - See [docs/SECURITY_AUDIT.md](docs/SECURITY_AUDIT.md) for the full audit
   record of this release.
 
-[Unreleased]: https://github.com/Lwb89dev/kairos/compare/v1.1.0...HEAD
+[Unreleased]: https://github.com/Lwb89dev/kairos/compare/v1.2.0...HEAD
+[1.2.0]: https://github.com/Lwb89dev/kairos/compare/v1.1.0...v1.2.0
 [1.1.0]: https://github.com/Lwb89dev/kairos/compare/v1.0.0...v1.1.0
 [1.0.0]: https://github.com/Lwb89dev/kairos/releases/tag/v1.0.0
 [0.1.3]: https://github.com/Lwb89dev/kairos/releases/tag/v0.1.3

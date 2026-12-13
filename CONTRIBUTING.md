@@ -1,4 +1,4 @@
-# Contributing to Kairos
+# Contributing to Echoes Tasks
 
 Thank you for helping improve Kairos. Contributions should preserve its core
 properties: offline-first behavior, explicit network use, authenticated

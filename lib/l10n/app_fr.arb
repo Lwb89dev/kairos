@@ -16,7 +16,7 @@
   "sectionLanguage": "Langue",
   "langSystem": "Système",
   "sectionSupport": "Assistance",
-  "supportKairosTitle": "Soutenir Kairos",
+  "supportKairosTitle": "Soutenir Echoes Tasks",
   "lightningAddressCopied": "Aucun portefeuille Lightning trouvé — adresse copiée : {address}",
   "@lightningAddressCopied": {
     "placeholders": {
@@ -78,7 +78,7 @@
   "loginPageTitle": "Connectez-vous pour synchroniser vos tâches chiffrées",
   "loginPageBody": "Utilisez une identité Nostr pour une synchronisation multi-appareils facultative, ou continuez sans compte et gardez tout en local.",
   "relaySetupTitle": "Choisissez vos relais",
-  "relaySetupBody": "Les relais stockent des tâches chiffrées pour la synchronisation avec Kairos sur vos autres appareils. Ajoutez-en un ou plusieurs, ou laissez ce champ vide et configurez la synchronisation plus tard.",
+  "relaySetupBody": "Les relais stockent des tâches chiffrées pour la synchronisation avec Echoes Tasks sur vos autres appareils. Ajoutez-en un ou plusieurs, ou laissez ce champ vide et configurez la synchronisation plus tard.",
   "relaySettingsLoadError": "Impossible de charger les paramètres des relais.",
   "taskGoneMessage": "Cette tâche n'existe plus.",
   "taskDetailsTitle": "Tâche",
@@ -157,7 +157,7 @@
   "importKeyButton": "Importer une clé existante",
   "importKeyFieldLabel": "nsec ou clé privée hexadécimale",
   "importButton": "Importer",
-  "storageFailureMessage": "Kairos n'a pas pu ouvrir sa base de données locale chiffrée. Redémarrez l'application. Ne réinitialisez pas les données de l'application ; si le problème persiste, signalez-le en privé.",
+  "storageFailureMessage": "Echoes Tasks n'a pas pu ouvrir sa base de données locale chiffrée. Redémarrez l'application. Ne réinitialisez pas les données de l'application ; si le problème persiste, signalez-le en privé.",
   "remindersLabel": "Rappels",
   "addReminderButton": "Ajouter un rappel",
   "remindersNeedDueDate": "Définissez une échéance pour ajouter des rappels",
@@ -170,7 +170,7 @@
   "notificationsTitle": "Rappels de tâches",
   "notificationsSubtitle": "M’avertir avant l’échéance d’une tâche",
   "sectionReminders": "Rappels",
-  "addToCalendarTitle": "Ajouter au calendrier Astraea",
-  "addToCalendarSubtitle": "Cette tâche apparaît aussi dans le calendrier et le widget d’Astraea, le jour de son échéance.",
+  "addToCalendarTitle": "Ajouter à Echoes Calendar",
+  "addToCalendarSubtitle": "Cette tâche apparaît aussi dans Echoes Calendar et son widget, le jour de son échéance.",
   "addToCalendarNeedsSync": "Nécessite un compte, un relais et une échéance"
 }

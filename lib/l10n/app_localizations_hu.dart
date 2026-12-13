@@ -59,7 +59,7 @@ class AppLocalizationsHu extends AppLocalizations {
   String get sectionSupport => 'Támogatás';
 
   @override
-  String get supportKairosTitle => 'Kairos támogatása';
+  String get supportKairosTitle => 'Echoes Tasks támogatása';
 
   @override
   String lightningAddressCopied(String address) {
@@ -204,7 +204,7 @@ class AppLocalizationsHu extends AppLocalizations {
 
   @override
   String get relaySetupBody =>
-      'A relék titkosított feladatokat tárolnak, hogy szinkronizálni tudd a Kairost a többi eszközöddel. Adj hozzá egyet vagy többet, vagy hagyd üresen, és állítsd be a szinkronizálást később.';
+      'A relék titkosított feladatokat tárolnak, hogy szinkronizálni tudd a Echoes Tasksi a többi eszközöddel. Adj hozzá egyet vagy többet, vagy hagyd üresen, és állítsd be a szinkronizálást később.';
 
   @override
   String get relaySettingsLoadError =>
@@ -382,7 +382,7 @@ class AppLocalizationsHu extends AppLocalizations {
 
   @override
   String get storageFailureMessage =>
-      'A Kairos nem tudta megnyitni a titkosított helyi adatbázisát. Indítsd újra az alkalmazást. Ne töröld az alkalmazás adatait; ha a probléma továbbra is fennáll, jelentsd privát módon.';
+      'A Echoes Tasks nem tudta megnyitni a titkosított helyi adatbázisát. Indítsd újra az alkalmazást. Ne töröld az alkalmazás adatait; ha a probléma továbbra is fennáll, jelentsd privát módon.';
 
   @override
   String get remindersLabel => 'Emlékeztetők';
@@ -448,11 +448,11 @@ class AppLocalizationsHu extends AppLocalizations {
   String get sectionReminders => 'Emlékeztetők';
 
   @override
-  String get addToCalendarTitle => 'Hozzáadás az Astraea naptárhoz';
+  String get addToCalendarTitle => 'Hozzáadás az Echoes Calendar naptárhoz';
 
   @override
   String get addToCalendarSubtitle =>
-      'Ez a feladat a határidő napján az Astraea naptárában és widgetjében is megjelenik.';
+      'Ez a feladat a határidő napján az Echoes Calendar naptárában és widgetjében is megjelenik.';
 
   @override
   String get addToCalendarNeedsSync => 'Fiók, relay és határidő szükséges';

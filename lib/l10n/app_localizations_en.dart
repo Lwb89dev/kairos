@@ -58,7 +58,7 @@ class AppLocalizationsEn extends AppLocalizations {
   String get sectionSupport => 'Support';
 
   @override
-  String get supportKairosTitle => 'Support Kairos';
+  String get supportKairosTitle => 'Support Echoes Tasks';
 
   @override
   String lightningAddressCopied(String address) {
@@ -199,7 +199,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get relaySetupBody =>
-      'Relays store encrypted tasks for synchronization with Kairos on your other devices. Add one or more, or leave this empty and configure sync later.';
+      'Relays store encrypted tasks for synchronization with Echoes Tasks on your other devices. Add one or more, or leave this empty and configure sync later.';
 
   @override
   String get relaySettingsLoadError => 'Could not load relay settings.';
@@ -375,7 +375,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get storageFailureMessage =>
-      'Kairos could not open its encrypted local database. Restart the app. Do not clear app data; if the problem persists, report it privately.';
+      'Echoes Tasks could not open its encrypted local database. Restart the app. Do not clear app data; if the problem persists, report it privately.';
 
   @override
   String get remindersLabel => 'Reminders';
@@ -440,11 +440,11 @@ class AppLocalizationsEn extends AppLocalizations {
   String get sectionReminders => 'Reminders';
 
   @override
-  String get addToCalendarTitle => 'Add to Astraea calendar';
+  String get addToCalendarTitle => 'Add to Echoes Calendar';
 
   @override
   String get addToCalendarSubtitle =>
-      'This task also appears in Astraea\'s calendar and widget, on the day it is due.';
+      'This task also appears in Echoes Calendar and its widget, on the day it is due.';
 
   @override
   String get addToCalendarNeedsSync =>

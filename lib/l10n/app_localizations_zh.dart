@@ -58,7 +58,7 @@ class AppLocalizationsZh extends AppLocalizations {
   String get sectionSupport => '支持';
 
   @override
-  String get supportKairosTitle => '支持 Kairos';
+  String get supportKairosTitle => '支持 Echoes Tasks';
 
   @override
   String lightningAddressCopied(String address) {
@@ -193,7 +193,7 @@ class AppLocalizationsZh extends AppLocalizations {
 
   @override
   String get relaySetupBody =>
-      '中继服务器存储加密任务，用于与您其他设备上的 Kairos 同步。可添加一个或多个，也可留空稍后再配置同步。';
+      '中继服务器存储加密任务，用于与您其他设备上的 Echoes Tasks 同步。可添加一个或多个，也可留空稍后再配置同步。';
 
   @override
   String get relaySettingsLoadError => '无法加载中继服务器设置。';
@@ -365,7 +365,7 @@ class AppLocalizationsZh extends AppLocalizations {
 
   @override
   String get storageFailureMessage =>
-      'Kairos 无法打开其本地加密数据库。请重启应用。请勿清除应用数据；如果问题持续存在，请私下反馈。';
+      'Echoes Tasks 无法打开其本地加密数据库。请重启应用。请勿清除应用数据；如果问题持续存在，请私下反馈。';
 
   @override
   String get remindersLabel => '提醒';
@@ -427,10 +427,10 @@ class AppLocalizationsZh extends AppLocalizations {
   String get sectionReminders => '提醒';
 
   @override
-  String get addToCalendarTitle => '添加到 Astraea 日历';
+  String get addToCalendarTitle => '添加到 Echoes Calendar 日历';
 
   @override
-  String get addToCalendarSubtitle => '该任务也会在截止当天显示在 Astraea 的日历和小组件中。';
+  String get addToCalendarSubtitle => '该任务也会在截止当天显示在 Echoes Calendar 的日历和小组件中。';
 
   @override
   String get addToCalendarNeedsSync => '需要账户、中继和截止日期';

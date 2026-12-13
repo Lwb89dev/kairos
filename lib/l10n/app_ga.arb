@@ -16,7 +16,7 @@
   "sectionLanguage": "Teanga",
   "langSystem": "Córas",
   "sectionSupport": "Tacaíocht",
-  "supportKairosTitle": "Tacaigh le Kairos",
+  "supportKairosTitle": "Tacaigh le Echoes Tasks",
   "lightningAddressCopied": "Níor aimsíodh sparán Lightning — cóipeáladh an seoladh: {address}",
   "@lightningAddressCopied": {
     "placeholders": {
@@ -78,7 +78,7 @@
   "loginPageTitle": "Sínigh isteach chun do chuid tascanna criptithe a shioncrónú",
   "loginPageBody": "Úsáid aitheantas Nostr le haghaidh sioncrónú roghnach ilghléasach, nó lean ar aghaidh gan cuntas agus coinnigh gach rud go háitiúil.",
   "relaySetupTitle": "Roghnaigh do relays",
-  "relaySetupBody": "Stórálann relays tascanna criptithe le haghaidh sioncrónaithe le Kairos ar do ghléasanna eile. Cuir ceann amháin nó níos mó leis, nó fág folamh é agus cumraigh sioncrónú níos déanaí.",
+  "relaySetupBody": "Stórálann relays tascanna criptithe le haghaidh sioncrónaithe le Echoes Tasks ar do ghléasanna eile. Cuir ceann amháin nó níos mó leis, nó fág folamh é agus cumraigh sioncrónú níos déanaí.",
   "relaySettingsLoadError": "Níorbh fhéidir socruithe an relay a luchtú.",
   "taskGoneMessage": "Níl an tasc seo ann a thuilleadh.",
   "taskDetailsTitle": "Tasc",
@@ -157,7 +157,7 @@
   "importKeyButton": "Iompórtáil eochair atá ann cheana",
   "importKeyFieldLabel": "nsec nó eochair phríobháideach heicsidheachúlach",
   "importButton": "Iompórtáil",
-  "storageFailureMessage": "Níorbh fhéidir le Kairos a bhunachar sonraí áitiúil criptithe a oscailt. Atosaigh an aip. Ná glan sonraí na haipe; má leanann an fhadhb, tuairiscigh í go príobháideach.",
+  "storageFailureMessage": "Níorbh fhéidir le Echoes Tasks a bhunachar sonraí áitiúil criptithe a oscailt. Atosaigh an aip. Ná glan sonraí na haipe; má leanann an fhadhb, tuairiscigh í go príobháideach.",
   "remindersLabel": "Meabhrúcháin",
   "addReminderButton": "Cuir meabhrúchán leis",
   "remindersNeedDueDate": "Socraigh spriocdháta chun meabhrúcháin a chur leis",
@@ -170,7 +170,7 @@
   "notificationsTitle": "Meabhrúcháin tascanna",
   "notificationsSubtitle": "Cuir in iúl dom roimh spriocdháta taisc",
   "sectionReminders": "Meabhrúcháin",
-  "addToCalendarTitle": "Cuir le féilire Astraea",
-  "addToCalendarSubtitle": "Taispeántar an tasc seo i bhféilire agus i ngiuirléid Astraea freisin, ar lá an spriocdháta.",
+  "addToCalendarTitle": "Cuir le féilire Echoes Calendar",
+  "addToCalendarSubtitle": "Taispeántar an tasc seo i bhféilire agus i ngiuirléid Echoes Calendar freisin, ar lá an spriocdháta.",
   "addToCalendarNeedsSync": "Teastaíonn cuntas, athsheachadán agus spriocdháta"
 }

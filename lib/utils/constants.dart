@@ -2,7 +2,7 @@
 class AppConstants {
   AppConstants._();
 
-  static const String appName = 'Kairos';
+  static const String appName = 'Echoes Tasks';
 
   // ---------------------------------------------------------------------
   // Nostr event kinds

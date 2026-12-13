@@ -69,8 +69,8 @@ class AstraeaLocalBridge {
       'event': event,
       'notification': {
         'show': notify,
-        'source': 'Kairos',
-        'title': notify ? 'Task from Kairos' : null,
+        'source': 'Echoes Tasks',
+        'title': notify ? 'Task from Echoes Tasks' : null,
         'body': notify ? task.title : null,
         // The receiver uses this key to avoid duplicate alerts when Kairos
         // retries the same revision or Astraea receives the same intent twice.

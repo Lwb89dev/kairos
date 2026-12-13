@@ -1,8 +1,8 @@
 name: kairos
-description: "Kairos - an offline-first, privacy-first task manager with optional encrypted Nostr synchronization."
+description: "Echoes Tasks - offline-first, privacy-first task manager on the Nostr protocol. Part of the Echoes suite."
 publish_to: 'none'
 
-version: 1.1.0+6
+version: 1.2.0+7
 
 environment:
   sdk: ^3.12.2
@@ -100,27 +100,26 @@ dev_dependencies:
   # assets/icon/. Regenerate after changing the source PNGs with:
   #   dart run flutter_launcher_icons
   flutter_launcher_icons: ^0.14.4
+  flutter_native_splash: ^2.4.8
 
+# App launcher icon matching the Echoes suite visual identity.
 flutter_launcher_icons:
   android: true
   image_path: "assets/icon/icon.png"
-  # A lighter mid-purple than the artwork's own darkest corner tone: at
-  # launcher-icon size the previous #16092F was dark enough to read as a
-  # flat black ring around the icon rather than as background color.
-  adaptive_icon_background: "#3D1F72"
-  # icon.png is a flat square (its own rounded corners baked in) with a
-  # soft transparent glow bleeding out past the artwork edges. Used
-  # directly as the adaptive foreground it sat outside Android's safe
-  # zone (glow included), so circular/squircle launcher masks cropped the
-  # glyph. icon_foreground.png is the artwork cropped tight to its opaque
-  # bounds and re-scaled to ~72% on a transparent canvas, so it stays
-  # inside the safe zone under every mask shape while leaving a much
-  # smaller background ring than a naive 60% resize of the unglow-cropped
-  # original would.
-  adaptive_icon_foreground: "assets/icon/icon_foreground.png"
-  # Padding is already baked into icon_foreground.png, so no extra inset
-  # is needed on top of it.
+  adaptive_icon_background: "#FCF8F0"
+  adaptive_icon_foreground: "assets/icon/android_adaptive_foreground.png"
   adaptive_icon_foreground_inset: 0
+
+# Splash screen matching Echoes Notes and the shared Echoes desk palette.
+flutter_native_splash:
+  color: "#F6EEFF"
+  color_dark: "#160C28"
+  image: assets/splash/splash_icon.png
+  android_12:
+    image: assets/splash/splash_icon_android12.png
+    color: "#F6EEFF"
+    color_dark: "#160C28"
+  web: false
 
 flutter:
   uses-material-design: true
@@ -128,3 +127,4 @@ flutter:
 
   assets:
     - assets/icon/
+    - assets/splash/

@@ -58,7 +58,7 @@ class AppLocalizationsDa extends AppLocalizations {
   String get sectionSupport => 'Support';
 
   @override
-  String get supportKairosTitle => 'Støt Kairos';
+  String get supportKairosTitle => 'Støt Echoes Tasks';
 
   @override
   String lightningAddressCopied(String address) {
@@ -202,7 +202,7 @@ class AppLocalizationsDa extends AppLocalizations {
 
   @override
   String get relaySetupBody =>
-      'Relæer gemmer krypterede opgaver til synkronisering med Kairos på dine andre enheder. Tilføj et eller flere, eller lad dette stå tomt og konfigurér synkronisering senere.';
+      'Relæer gemmer krypterede opgaver til synkronisering med Echoes Tasks på dine andre enheder. Tilføj et eller flere, eller lad dette stå tomt og konfigurér synkronisering senere.';
 
   @override
   String get relaySettingsLoadError =>
@@ -379,7 +379,7 @@ class AppLocalizationsDa extends AppLocalizations {
 
   @override
   String get storageFailureMessage =>
-      'Kairos kunne ikke åbne sin krypterede lokale database. Genstart appen. Ryd ikke appdata; hvis problemet fortsætter, så rapporter det privat.';
+      'Echoes Tasks kunne ikke åbne sin krypterede lokale database. Genstart appen. Ryd ikke appdata; hvis problemet fortsætter, så rapporter det privat.';
 
   @override
   String get remindersLabel => 'Påmindelser';
@@ -445,11 +445,11 @@ class AppLocalizationsDa extends AppLocalizations {
   String get sectionReminders => 'Påmindelser';
 
   @override
-  String get addToCalendarTitle => 'Føj til Astraea-kalender';
+  String get addToCalendarTitle => 'Føj til Echoes Calendar';
 
   @override
   String get addToCalendarSubtitle =>
-      'Denne opgave vises også i Astraeas kalender og widget på forfaldsdagen.';
+      'Denne opgave vises også i Echoes Calendar og dens widget på forfaldsdagen.';
 
   @override
   String get addToCalendarNeedsSync =>

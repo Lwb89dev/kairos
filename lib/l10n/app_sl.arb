@@ -16,7 +16,7 @@
   "sectionLanguage": "Jezik",
   "langSystem": "Sistemsko",
   "sectionSupport": "Podpora",
-  "supportKairosTitle": "Podpri Kairos",
+  "supportKairosTitle": "Podpri Echoes Tasks",
   "lightningAddressCopied": "Denarnica Lightning ni bila najdena — naslov je kopiran: {address}",
   "@lightningAddressCopied": {
     "placeholders": {
@@ -78,7 +78,7 @@
   "loginPageTitle": "Prijavite se za sinhronizacijo šifriranih opravil",
   "loginPageBody": "Uporabite Nostr identiteto za neobvezno sinhronizacijo med napravami ali nadaljujte brez računa in obdržite vse lokalno.",
   "relaySetupTitle": "Izberite svoje releje",
-  "relaySetupBody": "Releji shranjujejo šifrirana opravila za sinhronizacijo s Kairosom na vaših drugih napravah. Dodajte enega ali več ali pustite prazno in sinhronizacijo nastavite pozneje.",
+  "relaySetupBody": "Releji shranjujejo šifrirana opravila za sinhronizacijo s Echoes Tasks na vaših drugih napravah. Dodajte enega ali več ali pustite prazno in sinhronizacijo nastavite pozneje.",
   "relaySettingsLoadError": "Nastavitev relejev ni bilo mogoče naložiti.",
   "taskGoneMessage": "To opravilo ne obstaja več.",
   "taskDetailsTitle": "Opravilo",
@@ -157,7 +157,7 @@
   "importKeyButton": "Uvozi obstoječi ključ",
   "importKeyFieldLabel": "nsec ali šestnajstiški zasebni ključ",
   "importButton": "Uvozi",
-  "storageFailureMessage": "Kairos ni mogel odpreti svoje šifrirane lokalne podatkovne zbirke. Znova zaženite aplikacijo. Ne brišite podatkov aplikacije; če se težava nadaljuje, jo prijavite zasebno.",
+  "storageFailureMessage": "Echoes Tasks ni mogel odpreti svoje šifrirane lokalne podatkovne zbirke. Znova zaženite aplikacijo. Ne brišite podatkov aplikacije; če se težava nadaljuje, jo prijavite zasebno.",
   "remindersLabel": "Opomniki",
   "addReminderButton": "Dodaj opomnik",
   "remindersNeedDueDate": "Nastavi rok, da lahko dodaš opomnike",
@@ -170,7 +170,7 @@
   "notificationsTitle": "Opomniki za opravila",
   "notificationsSubtitle": "Obvesti me pred rokom opravila",
   "sectionReminders": "Opomniki",
-  "addToCalendarTitle": "Dodaj v koledar Astraea",
-  "addToCalendarSubtitle": "To opravilo se na dan roka prikaže tudi v koledarju in pripomočku Astraea.",
+  "addToCalendarTitle": "Dodaj v koledar Echoes Calendar",
+  "addToCalendarSubtitle": "To opravilo se na dan roka prikaže tudi v koledarju in pripomočku Echoes Calendar.",
   "addToCalendarNeedsSync": "Zahteva račun, rele in rok"
 }

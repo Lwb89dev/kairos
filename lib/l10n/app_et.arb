@@ -16,7 +16,7 @@
   "sectionLanguage": "Keel",
   "langSystem": "Süsteemne",
   "sectionSupport": "Toetus",
-  "supportKairosTitle": "Toeta Kairost",
+  "supportKairosTitle": "Toeta Echoes Tasksi",
   "lightningAddressCopied": "Lightning rahakotti ei leitud — aadress kopeeriti: {address}",
   "@lightningAddressCopied": {
     "placeholders": {
@@ -78,7 +78,7 @@
   "loginPageTitle": "Logige sisse, et sünkroonida oma krüpteeritud ülesandeid",
   "loginPageBody": "Kasutage Nostr identiteeti valikuliseks mitme seadme sünkroonimiseks või jätkake ilma kontota ja hoidke kõike kohapeal.",
   "relaySetupTitle": "Valige oma releed",
-  "relaySetupBody": "Releed salvestavad krüpteeritud ülesandeid sünkroonimiseks Kairosega teie teistes seadmetes. Lisage üks või mitu, või jätke tühjaks ja seadistage sünkroonimine hiljem.",
+  "relaySetupBody": "Releed salvestavad krüpteeritud ülesandeid sünkroonimiseks Echoes Tasksiga teie teistes seadmetes. Lisage üks või mitu, või jätke tühjaks ja seadistage sünkroonimine hiljem.",
   "relaySettingsLoadError": "Relee sätteid ei õnnestunud laadida.",
   "taskGoneMessage": "Seda ülesannet enam ei ole.",
   "taskDetailsTitle": "Ülesanne",
@@ -157,7 +157,7 @@
   "importKeyButton": "Impordi olemasolev võti",
   "importKeyFieldLabel": "nsec või kuueteistkümnendsüsteemis privaatvõti",
   "importButton": "Impordi",
-  "storageFailureMessage": "Kairos ei suutnud avada oma krüpteeritud kohalikku andmebaasi. Käivitage rakendus uuesti. Ärge kustutage rakenduse andmeid; kui probleem püsib, teatage sellest privaatselt.",
+  "storageFailureMessage": "Echoes Tasks ei suutnud avada oma krüpteeritud kohalikku andmebaasi. Käivitage rakendus uuesti. Ärge kustutage rakenduse andmeid; kui probleem püsib, teatage sellest privaatselt.",
   "remindersLabel": "Meeldetuletused",
   "addReminderButton": "Lisa meeldetuletus",
   "remindersNeedDueDate": "Määra tähtaeg, et lisada meeldetuletusi",
@@ -170,7 +170,7 @@
   "notificationsTitle": "Ülesannete meeldetuletused",
   "notificationsSubtitle": "Teavita mind enne ülesande tähtaega",
   "sectionReminders": "Meeldetuletused",
-  "addToCalendarTitle": "Lisa Astraea kalendrisse",
-  "addToCalendarSubtitle": "See ülesanne ilmub tähtajapäeval ka Astraea kalendrisse ja vidinasse.",
+  "addToCalendarTitle": "Lisa Echoes Calendar kalendrisse",
+  "addToCalendarSubtitle": "See ülesanne ilmub tähtajapäeval ka Echoes Calendar kalendrisse ja vidinasse.",
   "addToCalendarNeedsSync": "Nõuab kontot, releed ja tähtaega"
 }

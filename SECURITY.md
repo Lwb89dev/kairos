@@ -24,7 +24,7 @@ reasonable remediation window and agree on disclosure timing.
 
 ## Security boundaries
 
-Kairos encrypts local task records and Nostr event content. Nostr metadata is
+Echoes Tasks encrypts local task records and Nostr event content. Nostr metadata is
 not confidential, and a rooted, malicious or already-compromised operating
 system is outside the threat model. This code-assisted review does not replace
 an independent penetration test, supply-chain audit or formal cryptographic

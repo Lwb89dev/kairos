@@ -16,7 +16,7 @@
   "sectionLanguage": "Jazyk",
   "langSystem": "Systémový",
   "sectionSupport": "Podpora",
-  "supportKairosTitle": "Podpořit Kairos",
+  "supportKairosTitle": "Podpořit Echoes Tasks",
   "lightningAddressCopied": "Nebyla nalezena žádná Lightning peněženka — adresa zkopírována: {address}",
   "@lightningAddressCopied": {
     "placeholders": {
@@ -78,7 +78,7 @@
   "loginPageTitle": "Přihlaste se pro synchronizaci svých šifrovaných úkolů",
   "loginPageBody": "Použijte identitu Nostr pro volitelnou synchronizaci mezi zařízeními, nebo pokračujte bez účtu a ponechte vše lokálně.",
   "relaySetupTitle": "Vyberte své přenosové uzly",
-  "relaySetupBody": "Přenosové uzly ukládají šifrované úkoly pro synchronizaci s Kairos na vašich dalších zařízeních. Přidejte jeden nebo více, nebo ponechte prázdné a nastavte synchronizaci později.",
+  "relaySetupBody": "Přenosové uzly ukládají šifrované úkoly pro synchronizaci s Echoes Tasks na vašich dalších zařízeních. Přidejte jeden nebo více, nebo ponechte prázdné a nastavte synchronizaci později.",
   "relaySettingsLoadError": "Nastavení přenosových uzlů se nepodařilo načíst.",
   "taskGoneMessage": "Tento úkol už neexistuje.",
   "taskDetailsTitle": "Úkol",
@@ -157,7 +157,7 @@
   "importKeyButton": "Importovat existující klíč",
   "importKeyFieldLabel": "nsec nebo soukromý klíč v hex",
   "importButton": "Importovat",
-  "storageFailureMessage": "Aplikaci Kairos se nepodařilo otevřít šifrovanou lokální databázi. Restartujte aplikaci. Nemažte data aplikace; pokud problém přetrvává, nahlaste ho soukromě.",
+  "storageFailureMessage": "Aplikaci Echoes Tasks se nepodařilo otevřít šifrovanou lokální databázi. Restartujte aplikaci. Nemažte data aplikace; pokud problém přetrvává, nahlaste ho soukromě.",
   "remindersLabel": "Připomenutí",
   "addReminderButton": "Přidat připomenutí",
   "remindersNeedDueDate": "Nastav termín, abys mohl přidat připomenutí",
@@ -170,7 +170,7 @@
   "notificationsTitle": "Připomenutí úkolů",
   "notificationsSubtitle": "Upozornit mě před termínem úkolu",
   "sectionReminders": "Připomenutí",
-  "addToCalendarTitle": "Přidat do kalendáře Astraea",
-  "addToCalendarSubtitle": "Tento úkol se v den termínu objeví také v kalendáři a widgetu Astraea.",
+  "addToCalendarTitle": "Přidat do kalendáře Echoes Calendar",
+  "addToCalendarSubtitle": "Tento úkol se v den termínu objeví také v kalendáři a widgetu Echoes Calendar.",
   "addToCalendarNeedsSync": "Vyžaduje účet, relay a termín"
 }

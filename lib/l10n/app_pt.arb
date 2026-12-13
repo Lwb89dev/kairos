@@ -16,7 +16,7 @@
   "sectionLanguage": "Idioma",
   "langSystem": "Sistema",
   "sectionSupport": "Suporte",
-  "supportKairosTitle": "Apoie o Kairos",
+  "supportKairosTitle": "Apoie o Echoes Tasks",
   "lightningAddressCopied": "Nenhuma carteira Lightning encontrada — endereço copiado: {address}",
   "@lightningAddressCopied": {
     "placeholders": {
@@ -78,7 +78,7 @@
   "loginPageTitle": "Entre para sincronizar suas tarefas criptografadas",
   "loginPageBody": "Use uma identidade Nostr para sincronização opcional entre dispositivos, ou continue sem uma conta e mantenha tudo local.",
   "relaySetupTitle": "Escolha seus relays",
-  "relaySetupBody": "Os relays armazenam tarefas criptografadas para sincronização com o Kairos nos seus outros dispositivos. Adicione um ou mais, ou deixe em branco e configure a sincronização mais tarde.",
+  "relaySetupBody": "Os relays armazenam tarefas criptografadas para sincronização com o Echoes Tasks nos seus outros dispositivos. Adicione um ou mais, ou deixe em branco e configure a sincronização mais tarde.",
   "relaySettingsLoadError": "Não foi possível carregar as configurações dos relays.",
   "taskGoneMessage": "Esta tarefa não existe mais.",
   "taskDetailsTitle": "Tarefa",
@@ -157,7 +157,7 @@
   "importKeyButton": "Importar uma chave existente",
   "importKeyFieldLabel": "nsec ou chave privada hexadecimal",
   "importButton": "Importar",
-  "storageFailureMessage": "O Kairos não conseguiu abrir seu banco de dados local criptografado. Reinicie o app. Não limpe os dados do app; se o problema persistir, relate-o de forma privada.",
+  "storageFailureMessage": "O Echoes Tasks não conseguiu abrir seu banco de dados local criptografado. Reinicie o app. Não limpe os dados do app; se o problema persistir, relate-o de forma privada.",
   "remindersLabel": "Lembretes",
   "addReminderButton": "Adicionar lembrete",
   "remindersNeedDueDate": "Define um prazo para adicionar lembretes",
@@ -170,7 +170,7 @@
   "notificationsTitle": "Lembretes de tarefas",
   "notificationsSubtitle": "Avisar-me antes do prazo de uma tarefa",
   "sectionReminders": "Lembretes",
-  "addToCalendarTitle": "Adicionar ao calendário Astraea",
-  "addToCalendarSubtitle": "Esta tarefa aparece também no calendário e no widget do Astraea, no dia do prazo.",
+  "addToCalendarTitle": "Adicionar ao Echoes Calendar",
+  "addToCalendarSubtitle": "Esta tarefa aparece também no Echoes Calendar e no seu widget, no dia do prazo.",
   "addToCalendarNeedsSync": "Requer uma conta, um relay e um prazo"
 }

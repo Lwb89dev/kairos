@@ -16,7 +16,7 @@
   "sectionLanguage": "Valoda",
   "langSystem": "Sistēmas",
   "sectionSupport": "Atbalsts",
-  "supportKairosTitle": "Atbalsti Kairos",
+  "supportKairosTitle": "Atbalsti Echoes Tasks",
   "lightningAddressCopied": "Lightning maks netika atrasts — adrese nokopēta: {address}",
   "@lightningAddressCopied": {
     "placeholders": {
@@ -78,7 +78,7 @@
   "loginPageTitle": "Pierakstieties, lai sinhronizētu savus šifrētos uzdevumus",
   "loginPageBody": "Izmantojiet Nostr identitāti neobligātai sinhronizācijai starp vairākām ierīcēm vai turpiniet bez konta un saglabājiet visu lokāli.",
   "relaySetupTitle": "Izvēlieties savus releja serverus",
-  "relaySetupBody": "Releja serveri glabā šifrētus uzdevumus sinhronizācijai ar Kairos jūsu citās ierīcēs. Pievienojiet vienu vai vairākus, vai atstājiet tukšu un konfigurējiet sinhronizāciju vēlāk.",
+  "relaySetupBody": "Releja serveri glabā šifrētus uzdevumus sinhronizācijai ar Echoes Tasks jūsu citās ierīcēs. Pievienojiet vienu vai vairākus, vai atstājiet tukšu un konfigurējiet sinhronizāciju vēlāk.",
   "relaySettingsLoadError": "Neizdevās ielādēt releja servera iestatījumus.",
   "taskGoneMessage": "Šis uzdevums vairs neeksistē.",
   "taskDetailsTitle": "Uzdevums",
@@ -157,7 +157,7 @@
   "importKeyButton": "Importēt esošu atslēgu",
   "importKeyFieldLabel": "nsec vai heksadecimālā privātā atslēga",
   "importButton": "Importēt",
-  "storageFailureMessage": "Kairos neizdevās atvērt savu šifrēto lokālo datubāzi. Restartējiet lietotni. Nedzēsiet lietotnes datus; ja problēma turpinās, ziņojiet par to privāti.",
+  "storageFailureMessage": "Echoes Tasks neizdevās atvērt savu šifrēto lokālo datubāzi. Restartējiet lietotni. Nedzēsiet lietotnes datus; ja problēma turpinās, ziņojiet par to privāti.",
   "remindersLabel": "Atgādinājumi",
   "addReminderButton": "Pievienot atgādinājumu",
   "remindersNeedDueDate": "Iestati termiņu, lai pievienotu atgādinājumus",
@@ -170,7 +170,7 @@
   "notificationsTitle": "Uzdevumu atgādinājumi",
   "notificationsSubtitle": "Paziņot man pirms uzdevuma termiņa",
   "sectionReminders": "Atgādinājumi",
-  "addToCalendarTitle": "Pievienot Astraea kalendāram",
-  "addToCalendarSubtitle": "Šis uzdevums termiņa dienā parādās arī Astraea kalendārā un logrīkā.",
+  "addToCalendarTitle": "Pievienot Echoes Calendar kalendāram",
+  "addToCalendarSubtitle": "Šis uzdevums termiņa dienā parādās arī Echoes Calendar kalendārā un logrīkā.",
   "addToCalendarNeedsSync": "Nepieciešams konts, relejs un termiņš"
 }

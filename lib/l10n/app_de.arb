@@ -16,7 +16,7 @@
   "sectionLanguage": "Sprache",
   "langSystem": "System",
   "sectionSupport": "Support",
-  "supportKairosTitle": "Kairos unterstützen",
+  "supportKairosTitle": "Echoes Tasks unterstützen",
   "lightningAddressCopied": "Kein Lightning-Wallet gefunden — Adresse kopiert: {address}",
   "@lightningAddressCopied": {
     "placeholders": {
@@ -78,7 +78,7 @@
   "loginPageTitle": "Melde dich an, um deine verschlüsselten Aufgaben zu synchronisieren",
   "loginPageBody": "Nutze eine Nostr-Identität für optionale geräteübergreifende Synchronisierung oder mache ohne Konto weiter und behalte alles lokal.",
   "relaySetupTitle": "Wähle deine Relays",
-  "relaySetupBody": "Relays speichern verschlüsselte Aufgaben zur Synchronisierung mit Kairos auf deinen anderen Geräten. Füge eines oder mehrere hinzu, oder lass dies leer und richte die Synchronisierung später ein.",
+  "relaySetupBody": "Relays speichern verschlüsselte Aufgaben zur Synchronisierung mit Echoes Tasks auf deinen anderen Geräten. Füge eines oder mehrere hinzu, oder lass dies leer und richte die Synchronisierung später ein.",
   "relaySettingsLoadError": "Relay-Einstellungen konnten nicht geladen werden.",
   "taskGoneMessage": "Diese Aufgabe existiert nicht mehr.",
   "taskDetailsTitle": "Aufgabe",
@@ -157,7 +157,7 @@
   "importKeyButton": "Vorhandenen Schlüssel importieren",
   "importKeyFieldLabel": "nsec oder hexadezimaler privater Schlüssel",
   "importButton": "Importieren",
-  "storageFailureMessage": "Kairos konnte die verschlüsselte lokale Datenbank nicht öffnen. Starte die App neu. Lösche keine App-Daten; falls das Problem weiterhin besteht, melde es vertraulich.",
+  "storageFailureMessage": "Echoes Tasks konnte die verschlüsselte lokale Datenbank nicht öffnen. Starte die App neu. Lösche keine App-Daten; falls das Problem weiterhin besteht, melde es vertraulich.",
   "remindersLabel": "Erinnerungen",
   "addReminderButton": "Erinnerung hinzufügen",
   "remindersNeedDueDate": "Lege ein Fälligkeitsdatum fest, um Erinnerungen hinzuzufügen",
@@ -170,7 +170,7 @@
   "notificationsTitle": "Aufgabenerinnerungen",
   "notificationsSubtitle": "Vor Fälligkeit einer Aufgabe benachrichtigen",
   "sectionReminders": "Erinnerungen",
-  "addToCalendarTitle": "Zum Astraea-Kalender hinzufügen",
-  "addToCalendarSubtitle": "Diese Aufgabe erscheint am Fälligkeitstag auch in Astraeas Kalender und Widget.",
+  "addToCalendarTitle": "Zu Echoes Calendar hinzufügen",
+  "addToCalendarSubtitle": "Diese Aufgabe erscheint am Fälligkeitstag auch in Echoes Calendar und seinem Widget.",
   "addToCalendarNeedsSync": "Erfordert Konto, Relay und Fälligkeitsdatum"
 }

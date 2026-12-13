@@ -60,7 +60,7 @@ class AppLocalizationsLt extends AppLocalizations {
   String get sectionSupport => 'Parama';
 
   @override
-  String get supportKairosTitle => 'Paremti Kairos';
+  String get supportKairosTitle => 'Paremti Echoes Tasks';
 
   @override
   String lightningAddressCopied(String address) {
@@ -205,7 +205,7 @@ class AppLocalizationsLt extends AppLocalizations {
 
   @override
   String get relaySetupBody =>
-      'Relės saugo šifruotas užduotis sinchronizavimui su Kairos jūsų kituose įrenginiuose. Pridėkite vieną ar daugiau arba palikite tuščią ir sukonfigūruokite sinchronizavimą vėliau.';
+      'Relės saugo šifruotas užduotis sinchronizavimui su Echoes Tasks jūsų kituose įrenginiuose. Pridėkite vieną ar daugiau arba palikite tuščią ir sukonfigūruokite sinchronizavimą vėliau.';
 
   @override
   String get relaySettingsLoadError => 'Nepavyko įkelti relių nustatymų.';
@@ -382,7 +382,7 @@ class AppLocalizationsLt extends AppLocalizations {
 
   @override
   String get storageFailureMessage =>
-      'Kairos nepavyko atverti šifruotos vietinės duomenų bazės. Paleiskite programą iš naujo. Nevalykite programos duomenų; jei problema kartojasi, praneškite apie ją privačiai.';
+      'Echoes Tasks nepavyko atverti šifruotos vietinės duomenų bazės. Paleiskite programą iš naujo. Nevalykite programos duomenų; jei problema kartojasi, praneškite apie ją privačiai.';
 
   @override
   String get remindersLabel => 'Priminimai';
@@ -454,11 +454,11 @@ class AppLocalizationsLt extends AppLocalizations {
   String get sectionReminders => 'Priminimai';
 
   @override
-  String get addToCalendarTitle => 'Pridėti į Astraea kalendorių';
+  String get addToCalendarTitle => 'Pridėti į Echoes Calendar kalendorių';
 
   @override
   String get addToCalendarSubtitle =>
-      'Ši užduotis termino dieną taip pat matoma Astraea kalendoriuje ir valdiklyje.';
+      'Ši užduotis termino dieną taip pat matoma Echoes Calendar kalendoriuje ir valdiklyje.';
 
   @override
   String get addToCalendarNeedsSync => 'Reikia paskyros, relės ir termino';

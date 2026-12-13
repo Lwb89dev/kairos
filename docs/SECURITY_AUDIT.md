@@ -1,4 +1,4 @@
-# Kairos security and privacy audit
+# Echoes Tasks security and privacy audit
 
 Date: 19 July 2026
 
@@ -14,7 +14,7 @@ unit/widget tests and a debug Android build are the required release gate.
 ### High impact
 
 - Replaced plaintext task persistence with AES-256 encrypted Hive storage and a verified legacy migration.
-- Added a scoped Astraea local bridge: Android uses an explicit package-bound
+- Added a scoped Echoes Calendar local bridge: Android uses an explicit package-bound
   intent, while Linux uses the per-user `XDG_RUNTIME_DIR` Unix socket. Both
   carry a versioned envelope and remain best-effort; no public TCP listener or
   shared task database is exposed.
@@ -127,7 +127,7 @@ and event-cache cleanup. The suite now reports 161 passing tests.
 ## Residual risks
 
 1. Nostr metadata remains visible: public key, IP, relay choices, kind, opaque task `d` identifier, timestamps, frequency and approximate size.
-2. Kairos has no biometric/PIN app lock. Android recents protection prevents involuntary thumbnails but anyone with an unlocked device can open the app.
+2. Echoes Tasks has no biometric/PIN app lock. Android recents protection prevents involuntary thumbnails but anyone with an unlocked device can open the app.
 3. Secure storage and database encryption do not protect against a rooted device, malicious OS, runtime memory capture or an unlocked compromised process.
 4. `dart_nostr`, Amber and native secure-storage plugins remain supply-chain dependencies; they require continued update/advisory review.
 5. No integration tests currently exercise malicious live relays, MITM conditions, multiple disagreeing relays or a real Amber installation.

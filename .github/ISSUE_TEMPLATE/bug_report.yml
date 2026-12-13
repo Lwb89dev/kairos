@@ -1,5 +1,5 @@
 name: Bug report
-description: Report a reproducible problem in Kairos.
+description: Report a reproducible problem in Echoes Tasks.
 title: "[Bug]: "
 labels: [bug]
 body:
@@ -12,7 +12,7 @@ body:
   - type: input
     id: version
     attributes:
-      label: Kairos version
+      label: Echoes Tasks version
       placeholder: 0.1.0
     validations:
       required: true

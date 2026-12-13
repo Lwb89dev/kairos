@@ -16,7 +16,7 @@
   "sectionLanguage": "Språk",
   "langSystem": "System",
   "sectionSupport": "Support",
-  "supportKairosTitle": "Stöd Kairos",
+  "supportKairosTitle": "Stöd Echoes Tasks",
   "lightningAddressCopied": "Ingen Lightning-plånbok hittades — adressen kopierades: {address}",
   "@lightningAddressCopied": {
     "placeholders": {
@@ -78,7 +78,7 @@
   "loginPageTitle": "Logga in för att synkronisera dina krypterade uppgifter",
   "loginPageBody": "Använd en Nostr-identitet för valfri synkronisering mellan flera enheter, eller fortsätt utan konto och behåll allt lokalt.",
   "relaySetupTitle": "Välj dina reläer",
-  "relaySetupBody": "Reläer lagrar krypterade uppgifter för synkronisering med Kairos på dina andra enheter. Lägg till en eller flera, eller lämna detta tomt och konfigurera synkronisering senare.",
+  "relaySetupBody": "Reläer lagrar krypterade uppgifter för synkronisering med Echoes Tasks på dina andra enheter. Lägg till en eller flera, eller lämna detta tomt och konfigurera synkronisering senare.",
   "relaySettingsLoadError": "Kunde inte läsa in reläinställningarna.",
   "taskGoneMessage": "Den här uppgiften finns inte längre.",
   "taskDetailsTitle": "Uppgift",
@@ -157,7 +157,7 @@
   "importKeyButton": "Importera en befintlig nyckel",
   "importKeyFieldLabel": "nsec eller hexadecimal privat nyckel",
   "importButton": "Importera",
-  "storageFailureMessage": "Kairos kunde inte öppna sin krypterade lokala databas. Starta om appen. Rensa inte appdata; om problemet kvarstår, rapportera det privat.",
+  "storageFailureMessage": "Echoes Tasks kunde inte öppna sin krypterade lokala databas. Starta om appen. Rensa inte appdata; om problemet kvarstår, rapportera det privat.",
   "remindersLabel": "Påminnelser",
   "addReminderButton": "Lägg till påminnelse",
   "remindersNeedDueDate": "Ange ett förfallodatum för att lägga till påminnelser",
@@ -170,7 +170,7 @@
   "notificationsTitle": "Uppgiftspåminnelser",
   "notificationsSubtitle": "Meddela mig innan en uppgift förfaller",
   "sectionReminders": "Påminnelser",
-  "addToCalendarTitle": "Lägg till i Astraea-kalendern",
-  "addToCalendarSubtitle": "Uppgiften visas även i Astraeas kalender och widget på förfallodagen.",
+  "addToCalendarTitle": "Lägg till i Echoes Calendar",
+  "addToCalendarSubtitle": "Uppgiften visas även i Echoes Calendar och dess widget på förfallodagen.",
   "addToCalendarNeedsSync": "Kräver ett konto, ett relä och ett förfallodatum"
 }

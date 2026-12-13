@@ -58,7 +58,7 @@ class AppLocalizationsPl extends AppLocalizations {
   String get sectionSupport => 'Wsparcie';
 
   @override
-  String get supportKairosTitle => 'Wesprzyj Kairos';
+  String get supportKairosTitle => 'Wesprzyj Echoes Tasks';
 
   @override
   String lightningAddressCopied(String address) {
@@ -203,7 +203,7 @@ class AppLocalizationsPl extends AppLocalizations {
 
   @override
   String get relaySetupBody =>
-      'Przekaźniki przechowują zaszyfrowane zadania do synchronizacji z Kairos na Twoich innych urządzeniach. Dodaj jeden lub więcej albo zostaw to pole puste i skonfiguruj synchronizację później.';
+      'Przekaźniki przechowują zaszyfrowane zadania do synchronizacji z Echoes Tasks na Twoich innych urządzeniach. Dodaj jeden lub więcej albo zostaw to pole puste i skonfiguruj synchronizację później.';
 
   @override
   String get relaySettingsLoadError =>
@@ -380,7 +380,7 @@ class AppLocalizationsPl extends AppLocalizations {
 
   @override
   String get storageFailureMessage =>
-      'Kairos nie mógł otworzyć zaszyfrowanej lokalnej bazy danych. Uruchom aplikację ponownie. Nie czyść danych aplikacji; jeśli problem będzie się powtarzał, zgłoś go poufnie.';
+      'Echoes Tasks nie mógł otworzyć zaszyfrowanej lokalnej bazy danych. Uruchom aplikację ponownie. Nie czyść danych aplikacji; jeśli problem będzie się powtarzał, zgłoś go poufnie.';
 
   @override
   String get remindersLabel => 'Przypomnienia';
@@ -451,11 +451,11 @@ class AppLocalizationsPl extends AppLocalizations {
   String get sectionReminders => 'Przypomnienia';
 
   @override
-  String get addToCalendarTitle => 'Dodaj do kalendarza Astraea';
+  String get addToCalendarTitle => 'Dodaj do kalendarza Echoes Calendar';
 
   @override
   String get addToCalendarSubtitle =>
-      'To zadanie pojawi się także w kalendarzu i widżecie Astraea, w dniu terminu.';
+      'To zadanie pojawi się także w kalendarzu i widżecie Echoes Calendar, w dniu terminu.';
 
   @override
   String get addToCalendarNeedsSync => 'Wymaga konta, przekaźnika i terminu';

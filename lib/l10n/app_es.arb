@@ -16,7 +16,7 @@
   "sectionLanguage": "Idioma",
   "langSystem": "Sistema",
   "sectionSupport": "Soporte",
-  "supportKairosTitle": "Apoya a Kairos",
+  "supportKairosTitle": "Apoya a Echoes Tasks",
   "lightningAddressCopied": "No se encontró ninguna wallet Lightning — dirección copiada: {address}",
   "@lightningAddressCopied": {
     "placeholders": {
@@ -78,7 +78,7 @@
   "loginPageTitle": "Inicia sesión para sincronizar tus tareas cifradas",
   "loginPageBody": "Usa una identidad de Nostr para la sincronización opcional entre dispositivos, o continúa sin cuenta y mantén todo local.",
   "relaySetupTitle": "Elige tus relays",
-  "relaySetupBody": "Los relays almacenan tareas cifradas para la sincronización con Kairos en tus otros dispositivos. Añade uno o más, o deja esto vacío y configura la sincronización más tarde.",
+  "relaySetupBody": "Los relays almacenan tareas cifradas para la sincronización con Echoes Tasks en tus otros dispositivos. Añade uno o más, o deja esto vacío y configura la sincronización más tarde.",
   "relaySettingsLoadError": "No se pudieron cargar los ajustes de los relays.",
   "taskGoneMessage": "Esta tarea ya no existe.",
   "taskDetailsTitle": "Tarea",
@@ -157,7 +157,7 @@
   "importKeyButton": "Importar una clave existente",
   "importKeyFieldLabel": "nsec o clave privada hexadecimal",
   "importButton": "Importar",
-  "storageFailureMessage": "Kairos no pudo abrir su base de datos local cifrada. Reinicia la app. No borres los datos de la app; si el problema persiste, repórtalo de forma privada.",
+  "storageFailureMessage": "Echoes Tasks no pudo abrir su base de datos local cifrada. Reinicia la app. No borres los datos de la app; si el problema persiste, repórtalo de forma privada.",
   "remindersLabel": "Recordatorios",
   "addReminderButton": "Añadir recordatorio",
   "remindersNeedDueDate": "Establece una fecha límite para añadir recordatorios",
@@ -170,7 +170,7 @@
   "notificationsTitle": "Recordatorios de tareas",
   "notificationsSubtitle": "Avisarme antes de que venza una tarea",
   "sectionReminders": "Recordatorios",
-  "addToCalendarTitle": "Añadir al calendario de Astraea",
-  "addToCalendarSubtitle": "Esta tarea también aparece en el calendario y el widget de Astraea, el día de vencimiento.",
+  "addToCalendarTitle": "Añadir a Echoes Calendar",
+  "addToCalendarSubtitle": "Esta tarea también aparece en Echoes Calendar y su widget, el día de vencimiento.",
   "addToCalendarNeedsSync": "Requiere una cuenta, un relé y una fecha límite"
 }

@@ -58,7 +58,7 @@ class AppLocalizationsEt extends AppLocalizations {
   String get sectionSupport => 'Toetus';
 
   @override
-  String get supportKairosTitle => 'Toeta Kairost';
+  String get supportKairosTitle => 'Toeta Echoes Tasksi';
 
   @override
   String lightningAddressCopied(String address) {
@@ -203,7 +203,7 @@ class AppLocalizationsEt extends AppLocalizations {
 
   @override
   String get relaySetupBody =>
-      'Releed salvestavad krüpteeritud ülesandeid sünkroonimiseks Kairosega teie teistes seadmetes. Lisage üks või mitu, või jätke tühjaks ja seadistage sünkroonimine hiljem.';
+      'Releed salvestavad krüpteeritud ülesandeid sünkroonimiseks Echoes Tasksiga teie teistes seadmetes. Lisage üks või mitu, või jätke tühjaks ja seadistage sünkroonimine hiljem.';
 
   @override
   String get relaySettingsLoadError => 'Relee sätteid ei õnnestunud laadida.';
@@ -380,7 +380,7 @@ class AppLocalizationsEt extends AppLocalizations {
 
   @override
   String get storageFailureMessage =>
-      'Kairos ei suutnud avada oma krüpteeritud kohalikku andmebaasi. Käivitage rakendus uuesti. Ärge kustutage rakenduse andmeid; kui probleem püsib, teatage sellest privaatselt.';
+      'Echoes Tasks ei suutnud avada oma krüpteeritud kohalikku andmebaasi. Käivitage rakendus uuesti. Ärge kustutage rakenduse andmeid; kui probleem püsib, teatage sellest privaatselt.';
 
   @override
   String get remindersLabel => 'Meeldetuletused';
@@ -445,11 +445,11 @@ class AppLocalizationsEt extends AppLocalizations {
   String get sectionReminders => 'Meeldetuletused';
 
   @override
-  String get addToCalendarTitle => 'Lisa Astraea kalendrisse';
+  String get addToCalendarTitle => 'Lisa Echoes Calendar kalendrisse';
 
   @override
   String get addToCalendarSubtitle =>
-      'See ülesanne ilmub tähtajapäeval ka Astraea kalendrisse ja vidinasse.';
+      'See ülesanne ilmub tähtajapäeval ka Echoes Calendar kalendrisse ja vidinasse.';
 
   @override
   String get addToCalendarNeedsSync => 'Nõuab kontot, releed ja tähtaega';

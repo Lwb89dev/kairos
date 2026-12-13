@@ -21,7 +21,7 @@
          The wss-only rule for every other relay slot is enforced in Dart at
          three layers, and payloads are NIP-44 encrypted either way. -->
     <application
-        android:label="Kairos"
+        android:label="Tasks"
         android:name="${applicationName}"
         android:allowBackup="false"
         android:fullBackupContent="false"

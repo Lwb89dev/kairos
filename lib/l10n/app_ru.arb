@@ -16,7 +16,7 @@
   "sectionLanguage": "Язык",
   "langSystem": "Системный",
   "sectionSupport": "Поддержка",
-  "supportKairosTitle": "Поддержать Kairos",
+  "supportKairosTitle": "Поддержать Echoes Tasks",
   "lightningAddressCopied": "Кошелёк Lightning не найден — адрес скопирован: {address}",
   "@lightningAddressCopied": {
     "placeholders": {
@@ -78,7 +78,7 @@
   "loginPageTitle": "Войдите, чтобы синхронизировать ваши зашифрованные задачи",
   "loginPageBody": "Используйте личность Nostr для необязательной синхронизации между устройствами или продолжите без аккаунта и храните всё локально.",
   "relaySetupTitle": "Выберите ваши реле",
-  "relaySetupBody": "Реле хранят зашифрованные задачи для синхронизации с Kairos на других ваших устройствах. Добавьте один или несколько или оставьте это поле пустым и настройте синхронизацию позже.",
+  "relaySetupBody": "Реле хранят зашифрованные задачи для синхронизации с Echoes Tasks на других ваших устройствах. Добавьте один или несколько или оставьте это поле пустым и настройте синхронизацию позже.",
   "relaySettingsLoadError": "Не удалось загрузить настройки реле.",
   "taskGoneMessage": "Эта задача больше не существует.",
   "taskDetailsTitle": "Задача",
@@ -157,7 +157,7 @@
   "importKeyButton": "Импортировать существующий ключ",
   "importKeyFieldLabel": "nsec или приватный ключ в hex",
   "importButton": "Импортировать",
-  "storageFailureMessage": "Kairos не удалось открыть зашифрованную локальную базу данных. Перезапустите приложение. Не удаляйте данные приложения; если проблема не исчезнет, сообщите о ней конфиденциально.",
+  "storageFailureMessage": "Echoes Tasks не удалось открыть зашифрованную локальную базу данных. Перезапустите приложение. Не удаляйте данные приложения; если проблема не исчезнет, сообщите о ней конфиденциально.",
   "remindersLabel": "Напоминания",
   "addReminderButton": "Добавить напоминание",
   "remindersNeedDueDate": "Укажите срок, чтобы добавить напоминания",
@@ -170,7 +170,7 @@
   "notificationsTitle": "Напоминания о задачах",
   "notificationsSubtitle": "Уведомлять до наступления срока задачи",
   "sectionReminders": "Напоминания",
-  "addToCalendarTitle": "Добавить в календарь Astraea",
-  "addToCalendarSubtitle": "Эта задача появится также в календаре и виджете Astraea в день срока.",
+  "addToCalendarTitle": "Добавить в календарь Echoes Calendar",
+  "addToCalendarSubtitle": "Эта задача появится также в календаре и виджете Echoes Calendar в день срока.",
   "addToCalendarNeedsSync": "Требуются аккаунт, реле и срок"
 }

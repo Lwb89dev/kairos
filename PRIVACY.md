@@ -1,13 +1,13 @@
-# Kairos privacy policy
+# Echoes Tasks privacy policy
 
-Last updated: 19 July 2026
+Last updated: 13 December 2026
 
-Kairos works without a central service. This document describes what it stores
+Echoes Tasks (formerly *Kairos*) works without a central service. This document describes what it stores
 and when it communicates with third parties.
 
 ## Data stored on the device
 
-Kairos stores tasks, completion state, descriptions, due dates, tags, colors,
+Echoes Tasks stores tasks, completion state, descriptions, due dates, tags, colors,
 priorities, relay configuration and preferences locally. Task records are held
 in an AES-256 encrypted Hive database. Its key and any locally held Nostr
 private key are stored through the platform secure-storage facility. With
@@ -19,8 +19,8 @@ system's uninstall behavior.
 
 ## Network activity
 
-Fresh installations select no relay and Kairos can remain entirely local. With
-a Nostr account and user-selected relays, Kairos publishes NIP-44 encrypted task
+Fresh installations select no relay and Echoes Tasks can remain entirely local. With
+a Nostr account and user-selected relays, Echoes Tasks publishes NIP-44 encrypted task
 content and retrieves encrypted revisions. It does not silently add metadata
 relays: public profile lookup uses only the selected relays. A profile avatar
 may be downloaded over HTTPS from the URL in the user's authenticated public
@@ -34,7 +34,7 @@ independent third parties with their own retention and privacy practices.
 
 ## Analytics and advertising
 
-Kairos contains no advertising, analytics SDK, behavioral tracking or
+Echoes Tasks contains no advertising, analytics SDK, behavioral tracking or
 developer-operated telemetry backend. Release builds suppress application
 diagnostic logs.
 

@@ -223,9 +223,12 @@ class _IntroPage extends StatelessWidget {
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
-          ClipRRect(
-            borderRadius: BorderRadius.circular(16),
-            child: Image.asset('assets/icon/icon.png', width: 72, height: 72),
+          Image.asset(
+            'assets/icon/icon_squircle.png',
+            width: 84,
+            height: 84,
+            fit: BoxFit.contain,
+            filterQuality: FilterQuality.high,
           ),
           const SizedBox(height: 16),
           Text(

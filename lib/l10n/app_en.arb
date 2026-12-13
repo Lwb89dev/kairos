@@ -16,7 +16,7 @@
   "sectionLanguage": "Language",
   "langSystem": "System",
   "sectionSupport": "Support",
-  "supportKairosTitle": "Support Kairos",
+  "supportKairosTitle": "Support Echoes Tasks",
   "lightningAddressCopied": "No Lightning wallet found — address copied: {address}",
   "@lightningAddressCopied": {
     "placeholders": {
@@ -78,7 +78,7 @@
   "loginPageTitle": "Sign in to sync your encrypted tasks",
   "loginPageBody": "Use a Nostr identity for optional multi-device sync, or continue without an account and keep everything local.",
   "relaySetupTitle": "Choose your relays",
-  "relaySetupBody": "Relays store encrypted tasks for synchronization with Kairos on your other devices. Add one or more, or leave this empty and configure sync later.",
+  "relaySetupBody": "Relays store encrypted tasks for synchronization with Echoes Tasks on your other devices. Add one or more, or leave this empty and configure sync later.",
   "relaySettingsLoadError": "Could not load relay settings.",
   "taskGoneMessage": "This task no longer exists.",
   "taskDetailsTitle": "Task",
@@ -157,7 +157,7 @@
   "importKeyButton": "Import an existing key",
   "importKeyFieldLabel": "nsec or hex private key",
   "importButton": "Import",
-  "storageFailureMessage": "Kairos could not open its encrypted local database. Restart the app. Do not clear app data; if the problem persists, report it privately.",
+  "storageFailureMessage": "Echoes Tasks could not open its encrypted local database. Restart the app. Do not clear app data; if the problem persists, report it privately.",
   "remindersLabel": "Reminders",
   "@remindersLabel": {
     "description": "Section header for a task's reminder list in the editor"
@@ -226,11 +226,11 @@
   "@sectionReminders": {
     "description": "Settings section header for reminder options"
   },
-  "addToCalendarTitle": "Add to Astraea calendar",
+  "addToCalendarTitle": "Add to Echoes Calendar",
   "@addToCalendarTitle": {
     "description": "Editor option publishing the task as a calendar event"
   },
-  "addToCalendarSubtitle": "This task also appears in Astraea's calendar and widget, on the day it is due.",
+  "addToCalendarSubtitle": "This task also appears in Echoes Calendar and its widget, on the day it is due.",
   "@addToCalendarSubtitle": {
     "description": "Explanation under the Astraea calendar option"
   },

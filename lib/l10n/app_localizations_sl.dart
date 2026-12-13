@@ -58,7 +58,7 @@ class AppLocalizationsSl extends AppLocalizations {
   String get sectionSupport => 'Podpora';
 
   @override
-  String get supportKairosTitle => 'Podpri Kairos';
+  String get supportKairosTitle => 'Podpri Echoes Tasks';
 
   @override
   String lightningAddressCopied(String address) {
@@ -203,7 +203,7 @@ class AppLocalizationsSl extends AppLocalizations {
 
   @override
   String get relaySetupBody =>
-      'Releji shranjujejo šifrirana opravila za sinhronizacijo s Kairosom na vaših drugih napravah. Dodajte enega ali več ali pustite prazno in sinhronizacijo nastavite pozneje.';
+      'Releji shranjujejo šifrirana opravila za sinhronizacijo s Echoes Tasks na vaših drugih napravah. Dodajte enega ali več ali pustite prazno in sinhronizacijo nastavite pozneje.';
 
   @override
   String get relaySettingsLoadError =>
@@ -380,7 +380,7 @@ class AppLocalizationsSl extends AppLocalizations {
 
   @override
   String get storageFailureMessage =>
-      'Kairos ni mogel odpreti svoje šifrirane lokalne podatkovne zbirke. Znova zaženite aplikacijo. Ne brišite podatkov aplikacije; če se težava nadaljuje, jo prijavite zasebno.';
+      'Echoes Tasks ni mogel odpreti svoje šifrirane lokalne podatkovne zbirke. Znova zaženite aplikacijo. Ne brišite podatkov aplikacije; če se težava nadaljuje, jo prijavite zasebno.';
 
   @override
   String get remindersLabel => 'Opomniki';
@@ -451,11 +451,11 @@ class AppLocalizationsSl extends AppLocalizations {
   String get sectionReminders => 'Opomniki';
 
   @override
-  String get addToCalendarTitle => 'Dodaj v koledar Astraea';
+  String get addToCalendarTitle => 'Dodaj v koledar Echoes Calendar';
 
   @override
   String get addToCalendarSubtitle =>
-      'To opravilo se na dan roka prikaže tudi v koledarju in pripomočku Astraea.';
+      'To opravilo se na dan roka prikaže tudi v koledarju in pripomočku Echoes Calendar.';
 
   @override
   String get addToCalendarNeedsSync => 'Zahteva račun, rele in rok';

@@ -193,7 +193,7 @@ class AstraeaCalendarMirror {
   /// The task's own description, prefixed so someone reading their calendar
   /// can tell where the entry came from and which app to edit it in.
   String _descriptionFor(Task task) {
-    const marker = 'Kairos task';
+    const marker = 'Task from Echoes Tasks';
     final description = task.description?.trim();
     if (description == null || description.isEmpty) return marker;
     return '$marker\n\n$description';

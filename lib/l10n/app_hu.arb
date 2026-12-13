@@ -16,7 +16,7 @@
   "sectionLanguage": "Nyelv",
   "langSystem": "Rendszer",
   "sectionSupport": "Támogatás",
-  "supportKairosTitle": "Kairos támogatása",
+  "supportKairosTitle": "Echoes Tasks támogatása",
   "lightningAddressCopied": "Nem található Lightning tárca — cím másolva: {address}",
   "@lightningAddressCopied": {
     "placeholders": {
@@ -78,7 +78,7 @@
   "loginPageTitle": "Jelentkezz be a titkosított feladataid szinkronizálásához",
   "loginPageBody": "Használj Nostr-azonosítót az opcionális, több eszköz közötti szinkronizáláshoz, vagy folytasd fiók nélkül, és tarts mindent helyben.",
   "relaySetupTitle": "Válaszd ki a réléidet",
-  "relaySetupBody": "A relék titkosított feladatokat tárolnak, hogy szinkronizálni tudd a Kairost a többi eszközöddel. Adj hozzá egyet vagy többet, vagy hagyd üresen, és állítsd be a szinkronizálást később.",
+  "relaySetupBody": "A relék titkosított feladatokat tárolnak, hogy szinkronizálni tudd a Echoes Tasksi a többi eszközöddel. Adj hozzá egyet vagy többet, vagy hagyd üresen, és állítsd be a szinkronizálást később.",
   "relaySettingsLoadError": "Nem sikerült betölteni a relébeállításokat.",
   "taskGoneMessage": "Ez a feladat már nem létezik.",
   "taskDetailsTitle": "Feladat",
@@ -157,7 +157,7 @@
   "importKeyButton": "Meglévő kulcs importálása",
   "importKeyFieldLabel": "nsec vagy hexadecimális privát kulcs",
   "importButton": "Importálás",
-  "storageFailureMessage": "A Kairos nem tudta megnyitni a titkosított helyi adatbázisát. Indítsd újra az alkalmazást. Ne töröld az alkalmazás adatait; ha a probléma továbbra is fennáll, jelentsd privát módon.",
+  "storageFailureMessage": "A Echoes Tasks nem tudta megnyitni a titkosított helyi adatbázisát. Indítsd újra az alkalmazást. Ne töröld az alkalmazás adatait; ha a probléma továbbra is fennáll, jelentsd privát módon.",
   "remindersLabel": "Emlékeztetők",
   "addReminderButton": "Emlékeztető hozzáadása",
   "remindersNeedDueDate": "Állíts be határidőt az emlékeztetők hozzáadásához",
@@ -170,7 +170,7 @@
   "notificationsTitle": "Feladat-emlékeztetők",
   "notificationsSubtitle": "Értesíts a feladat határideje előtt",
   "sectionReminders": "Emlékeztetők",
-  "addToCalendarTitle": "Hozzáadás az Astraea naptárhoz",
-  "addToCalendarSubtitle": "Ez a feladat a határidő napján az Astraea naptárában és widgetjében is megjelenik.",
+  "addToCalendarTitle": "Hozzáadás az Echoes Calendar naptárhoz",
+  "addToCalendarSubtitle": "Ez a feladat a határidő napján az Echoes Calendar naptárában és widgetjében is megjelenik.",
   "addToCalendarNeedsSync": "Fiók, relay és határidő szükséges"
 }

@@ -58,7 +58,7 @@ class AppLocalizationsFr extends AppLocalizations {
   String get sectionSupport => 'Assistance';
 
   @override
-  String get supportKairosTitle => 'Soutenir Kairos';
+  String get supportKairosTitle => 'Soutenir Echoes Tasks';
 
   @override
   String lightningAddressCopied(String address) {
@@ -203,7 +203,7 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String get relaySetupBody =>
-      'Les relais stockent des tâches chiffrées pour la synchronisation avec Kairos sur vos autres appareils. Ajoutez-en un ou plusieurs, ou laissez ce champ vide et configurez la synchronisation plus tard.';
+      'Les relais stockent des tâches chiffrées pour la synchronisation avec Echoes Tasks sur vos autres appareils. Ajoutez-en un ou plusieurs, ou laissez ce champ vide et configurez la synchronisation plus tard.';
 
   @override
   String get relaySettingsLoadError =>
@@ -383,7 +383,7 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String get storageFailureMessage =>
-      'Kairos n\'a pas pu ouvrir sa base de données locale chiffrée. Redémarrez l\'application. Ne réinitialisez pas les données de l\'application ; si le problème persiste, signalez-le en privé.';
+      'Echoes Tasks n\'a pas pu ouvrir sa base de données locale chiffrée. Redémarrez l\'application. Ne réinitialisez pas les données de l\'application ; si le problème persiste, signalez-le en privé.';
 
   @override
   String get remindersLabel => 'Rappels';
@@ -449,11 +449,11 @@ class AppLocalizationsFr extends AppLocalizations {
   String get sectionReminders => 'Rappels';
 
   @override
-  String get addToCalendarTitle => 'Ajouter au calendrier Astraea';
+  String get addToCalendarTitle => 'Ajouter à Echoes Calendar';
 
   @override
   String get addToCalendarSubtitle =>
-      'Cette tâche apparaît aussi dans le calendrier et le widget d’Astraea, le jour de son échéance.';
+      'Cette tâche apparaît aussi dans Echoes Calendar et son widget, le jour de son échéance.';
 
   @override
   String get addToCalendarNeedsSync =>
