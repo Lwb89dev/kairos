@@ -37,7 +37,7 @@ dependencies:
   flutter_secure_storage: ^10.3.1
 
   # Stable per-task ids (also used as the Kind-30789 `d` tag suffix).
-  uuid: ^4.5.3
+  uuid: ^4.7.0
 
   # Login via Amber (NIP-55 external signer, Android only): the app never
   # sees the private key. On Android this is the true "authenticate once for
